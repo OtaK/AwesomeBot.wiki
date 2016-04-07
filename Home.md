@@ -1,5 +1,4 @@
-What is AwesomeBot?
--------------------
+### What is AwesomeBot?
 
 *The best Discord bot! I add tons of cool stuff to any Discord server, providing external content, acting as a mod, and talking to members*
 
@@ -28,8 +27,7 @@ In addition, he has many built-in utility functions:
 
 And finally, AwesomeBot can conduct **in-chat polls**, offers a fun **live trivia game**, and provides **karma for Discord**. He is fully configurable via private message or online, and can be controlled independently between servers. New servers can be added simply by PMing the bot an invite link, and admins are automatically detected.
 
-About This Repo
----------------
+### About This Repo
 
 This repository provides the source for the already-running `@AwesomeBot` instance. You are free to use this code as a base for your own bot, so long as you abide by the terms set in the license. Also, please join our [private Discord server](https://discord.gg/0pRFCTcG2aIY53Jk) if you are modifying the code in any way.
 
@@ -37,7 +35,6 @@ If you want a stable bot, please use the [latest milestone release](https://gith
 
 Note that I am very busy with work, so this repository will only be updated for milestone releases and development may cease at any time. Also, I know this project is *very* poorly written; keep in mind that I have spent embarrassingly little time on this.
 
-Learn More
-----------
+### Learn More
 
 This wiki provides all the info you need about AwesomeBot, including extended help for each command and documentation for extension and admin features.
