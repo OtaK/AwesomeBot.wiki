@@ -1,5 +1,8 @@
 Listed on this page are the various commands that AwesomeBot contains, along with short descriptions of what those commands do. Click on a command name for detailed information on that command.
 
+### How to Use Commands
+Public commands are available in any channel/server where the bot is connected. The bot will respond when the message begins with his mention, for example: `@AwesomeBot <command> <option1> <option2>`. For PM commands, simply start the message with the command name.
+
 General Commands
 ----------------
 Each of the following are available for use in a public chat. Tag the bot and use on of these commands.
@@ -7,13 +10,15 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | Command | Description
 |:-------:| -----------
 | [about](#about)          | Tells you all about the bot and where to get more info
-| [[chatterbot]]           | Displays the chatterbot currently in use
+| [appstore](#appstore/linkme) | Searches the Apple App Store for one or more apps
+| [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [[convert]]              | Converts between units of measurement and currencies
 | [[games]]                | Lists the games being played on this server in descending order
 | [[gif]]                  | Gets a GIF from Giphy with the given tags
 | [[help]]                 | Shows the complete list of bot commands and features specific to this server or help for a single command
 | [[image]]                | Searches Google Images with the given query and returns the first or a random result
 | [[join]]                 | Returns the OAuth URL to add the bot to a server
+| [linkme](#appstore/linkme) | Searches the Google Play Store for one or more apps
 | [[me]]                   | This commands emulates the `/me` command in other bots
 | [[ping]]                 | A useful command to tell if the bot is alive
 | [[points]]               | A quick way to get the number of points for a user
@@ -42,6 +47,14 @@ Anything else will be passed to the active chatterbot, either [Cleverbot](https:
 The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
 
 ![about message](http://i.imgur.com/nTisO1Y.png)
+
+### appstore/linkme
+Have you ever wanted to quickly link a cool app for someone? This command lets you do just that. It doesn't even require tagging the bot; regardless of platform, you can easily search for app listings and pull up their ratings and prices. For the Google Play store, use `linkme`; for the Apple App Store, use `appstore`. The syntax is the same for both commands, but we will use linkme for examples here.
+
+To fetch an app link, send a message with `linkme <app name>` and the bot will send a listing with the name, developer, rating, price, and URL. You can fetch multiple apps by using `linkme app1, app2, app3`. Some apps are restricted by region, but AwesomeBot searches the US store by default.
+
+### chatterbot
+Without any options, this commands shows the active chatterbot in this server, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku). If you are a bot admin, you can use the `switch` option to toggle between them.
 
 PM commands
 -----------
