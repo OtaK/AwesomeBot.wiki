@@ -6,7 +6,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 
 | Command | Description
 |:-------:| -----------
-| [[about]]                | Tells you all about the bot and where to get more info
+| [about](#about)          | Tells you all about the bot and where to get more info
 | [[chatterbot]]           | Displays the chatterbot currently in use
 | [[convert]]              | Converts between units of measurement and currencies
 | [[games]]                | Lists the games being played on this server in descending order
@@ -51,5 +51,10 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 | [[remindme]] | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [[say]]      | Says something in the main chat
 | [[vote]]     | Discreetly votes on a poll in the main chat
+
+### about
+The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
+
+![about message](http://i.imgur.com/nTisO1Y.png)
 
 Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
