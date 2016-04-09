@@ -10,7 +10,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | Command | Description
 |:-------:| -----------
 | [about](#about)          | Tells you all about the bot and where to get more info
-| [appstore](#appstore/linkme) | Searches the Apple App Store for one or more apps
+| [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [[convert]]              | Converts between units of measurement and currencies
 | [[games]]                | Lists the games being played on this server in descending order
@@ -48,7 +48,7 @@ The about command tells you about the bot and where to find additional informati
 
 ![about message](http://i.imgur.com/nTisO1Y.png)
 
-### appstore/linkme
+### appstore and linkme
 Have you ever wanted to quickly link a cool app for someone? This command lets you do just that. It doesn't even require tagging the bot; regardless of platform, you can easily search for app listings and pull up their ratings and prices. For the Google Play store, use `linkme`; for the Apple App Store, use `appstore`. The syntax is the same for both commands, but we will use linkme for examples here.
 
 To fetch an app link, send a message with `linkme <app name>` and the bot will send a listing with the name, developer, rating, price, and URL. You can fetch multiple apps by using `linkme app1, app2, app3`. Some apps are restricted by region, but AwesomeBot searches the US store by default.
