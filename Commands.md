@@ -1,14 +1,14 @@
 Listed on this page are the various commands that AwesomeBot contains, along with short descriptions of what those commands do. Click on a command name for detailed information on that command.
 
-#### General Commands
+### General Commands
 
 Each of the following are available for use in a public chat. Tag the bot and use on of these commands.
 
 | Command | Description
 |:-------:| -----------
-| about                | Tells you all about the bot and where to get more info
-| chatterbot           | Displays the chatterbot currently in use
-| convert              | Converts between units of measurement and currencies
+| [[about|about]]                | Tells you all about the bot and where to get more info
+| [[chatterbot|chatterbot]           | Displays the chatterbot currently in use
+| [[convert]]              | Converts between units of measurement and currencies
 | games                | Lists the games being played on this server in descending order
 | gif                  | Gets a GIF from Giphy with the given tags
 | help                 | Shows the complete list of bot commands and features specific to this server or help for a single command
@@ -38,7 +38,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 
 Anything else will be passed to the active chatterbot, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
 
-#### PM commands
+### PM commands
 The following commands work via PMing the bot on Discord. Tagging the bot is not necessary.
 
 | Command | Description
