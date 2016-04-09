@@ -12,13 +12,13 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [about](#about)          | Tells you all about the bot and where to get more info
 | [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
-| [[convert]]              | Converts between units of measurement and currencies
+| [convert](#convert)      | Converts between units of measurement and currencies
 | [[games]]                | Lists the games being played on this server in descending order
 | [[gif]]                  | Gets a GIF from Giphy with the given tags
 | [[help]]                 | Shows the complete list of bot commands and features specific to this server or help for a single command
 | [[image]]                | Searches Google Images with the given query and returns the first or a random result
 | [[join]]                 | Returns the OAuth URL to add the bot to a server
-| [linkme](#appstore/linkme) | Searches the Google Play Store for one or more apps
+| [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
 | [[me]]                   | This commands emulates the `/me` command in other bots
 | [[ping]]                 | A useful command to tell if the bot is alive
 | [[points]]               | A quick way to get the number of points for a user
@@ -49,12 +49,54 @@ The about command tells you about the bot and where to find additional informati
 ![about message](http://i.imgur.com/nTisO1Y.png)
 
 ### appstore and linkme
+**Usage:** `appstore app1[,app2,...]` or `linkme app1[,app2,...]`
+
 Have you ever wanted to quickly link a cool app for someone? This command lets you do just that. It doesn't even require tagging the bot; regardless of platform, you can easily search for app listings and pull up their ratings and prices. For the Google Play store, use `linkme`; for the Apple App Store, use `appstore`. The syntax is the same for both commands, but we will use linkme for examples here.
 
 To fetch an app link, send a message with `linkme <app name>` and the bot will send a listing with the name, developer, rating, price, and URL. You can fetch multiple apps by using `linkme app1, app2, app3`. Some apps are restricted by region, but AwesomeBot searches the US store by default.
 
 ### chatterbot
+**Usage:** `chatterbot [switch]`
+
 Without any options, this commands shows the active chatterbot in this server, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku). If you are a bot admin, you can use the `switch` option to toggle between them.
+
+### convert
+**Usage:** `convert <numerical quantity> <original unit> to <desired unit>`
+
+This command converts between units of measurement and currencies. Here's a list of supported units:
+* Length
+  * mm
+  * cm
+  * m
+  * in
+  * ft
+  * mi
+* Mass
+  * mcg
+  * mg
+  * g
+  * kg
+  * oz
+  * lb
+* Volume
+  * mm3
+  * cm3
+  * ml
+  * ltr
+  * m3
+  * km3
+  * tsp
+  * tbsp
+  * in3
+  * fl-oz
+  * cup
+  * pnt
+  * qt
+  * gal
+  * ft3
+  * yd3
+
+You can also use standard currency codes, with data provided by [Open Exchange Rates](https://openexchangerates.org/).
 
 PM commands
 -----------
