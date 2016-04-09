@@ -1,7 +1,7 @@
 Listed on this page are the various commands that AwesomeBot contains, along with short descriptions of what those commands do. Click on a command name for detailed information on that command.
 
-### General Commands
-
+General Commands
+----------------
 Each of the following are available for use in a public chat. Tag the bot and use on of these commands.
 
 | Command | Description
@@ -38,7 +38,13 @@ Each of the following are available for use in a public chat. Tag the bot and us
 
 Anything else will be passed to the active chatterbot, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
 
-### PM commands
+### about
+The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
+
+![about message](http://i.imgur.com/nTisO1Y.png)
+
+PM commands
+-----------
 The following commands work via PMing the bot on Discord. Tagging the bot is not necessary.
 
 | Command | Description
@@ -51,10 +57,5 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 | [[remindme]] | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [[say]]      | Says something in the main chat
 | [[vote]]     | Discreetly votes on a poll in the main chat
-
-### about
-The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
-
-![about message](http://i.imgur.com/nTisO1Y.png)
 
 Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
