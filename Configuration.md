@@ -42,4 +42,4 @@ You can add custom functionality to the bot without having to host your own bot 
 
 Here you can refresh the server settings, change the config panels theme and also securely log out.
 
-
+_By [tinytaco](www.twitter.com/tinytaco8)_
