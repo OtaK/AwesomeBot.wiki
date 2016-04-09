@@ -13,17 +13,17 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [convert](#convert)      | Converts between units of measurement and currencies
-| [[games]]                | Lists the games being played on this server in descending order
-| [[gif]]                  | Gets a GIF from Giphy with the given tags
-| [[help]]                 | Shows the complete list of bot commands and features specific to this server or help for a single command
-| [[image]]                | Searches Google Images with the given query and returns the first or a random result
-| [[join]]                 | Returns the OAuth URL to add the bot to a server
+| [games](#games)          | Lists the games being played on this server in descending order
+| [gif](#gif)              | Gets a GIF from Giphy with the given tags
+| [help](#help)            | Shows the complete list of bot commands and features specific to this server or help for a single command
+| [image](#image)          | Searches Google Images with the given query and returns the first or a random result
+| [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
-| [[me]]                   | This commands emulates the `/me` command in other bots
-| [[ping]]                 | A useful command to tell if the bot is alive
-| [[points]]               | A quick way to get the number of points for a user
-| [[profile]]              | An all-in-one command to view or set information about users
-| [[quote]]                | Get the Forbes Quote of the Day as well as the author and URL, or creates a quote from yourself
+| [me](#me)                | This commands emulates the `/me` command in other bots
+| [ping](#ping)            | A useful command to tell if the bot is alive
+| [points](#points)        | A quick way to get the number of points for a user
+| [profile](#profile)      | An all-in-one command to view or set information about users
+| [quote](#quote)          | Get the Forbes Quote of the Day as well as the author and URL, or creates a quote from yourself
 | [[reddit]]               | Gets the top 1-5 HOT posts from a given sub on Reddit
 | [[remindme]]             | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [[roll]]                 | Generate a random number. Without any parameters, this will roll a 6-sided die
@@ -97,6 +97,42 @@ This command converts between units of measurement and currencies. Here's a list
   * yd3
 
 You can also use standard currency codes, with data provided by [Open Exchange Rates](https://openexchangerates.org/).
+
+### games
+Lists all of the games being played on the server in descending order of number of players. Also shown are the specific members playing each game and the cumulative time spent on each game in the past week.
+
+### gif
+Fetches a GIF from Giphy with the given tags. There isn't anything else to it; just use `gif <tags to search for>` and let the memes flow...
+
+### help
+**Usage:** `help [<command name>] [public]`
+
+*We've gone full meta.* This command provides information about bot commands. With no options, you'll receive a complete list of commands and features specific to the server via PM. If you include a command name as a parameter, you can view the extended help for that command. Using the `public` option at the end will show the appropriate help content in the main chat instead of via PM.
+
+### image
+**Usage:** `image <query> [random]`
+
+Much like the GIF command, the image command simply fetches the top Google Image Search result for a given query. Using the `random` option at the end will make it a random hit instead of top (for example: `image AwesomeBot random`).
+
+### join
+With the new Discord official API, bots cannot accept normal invites to servers. Instead, you can use this command (it does not take any parameters) to get the OAuth URL for the bot, which will allow you to add it one of your servers. Note that you must have the Manage Server permission in a server to add a bot to it.
+
+### me
+**Usage:** `me <what you're doing>`
+
+This command is very similar to the `/me` command in other bots. It's best used as a way to post a status. For instance, `me is going to bed` would produce `@you is going to bed`.
+
+### ping
+The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive.
+
+### points
+**Usage:** `points [<user, "me" or "lottery">]`
+
+The points command provides a minimal way to check how many points a user has or get a list of all the members with positive points on the server. `points me` gets your points, `points <username>`, and just `points` lists users' points on the server in descending order.
+
+We'll also take this opportunity to describe the AwesomePoints karma system. This is one of AwesomeBot's exclusive features, and it's integrated throughout the bot. It works much like karma on Reddit, but can be disabled per-server and there's no downvoting. Use `@user +1`, `@user ^`, `@user up`, `^` (for the previous message) to upvote a user. This will give them 1 point without taking any away from you. `@user gild`, on the other hand, will give the user 10 points from your points. On servers with spam/NSFW filter enabled, you'll *lose* 50-100 points for violations. If the server has stats enabled, you'll get points proportional to your activity level if you are one of the 5 most active on the server at the end of the week. 
+
+Another way to get points is by winning the PointsBall lottery. Use `points lottery` to buy a ticket, which costs 500 points. You can buy as many tickets as you wish, only limited by the number of points you have. You can use `points lottery end` to choose the lottery winner immediately or wait an hour. There are some restrictions on this, though. There must be at least one other person who bought a lottery ticket and the winner cannot be a blocked user, so try not to spam when buying tickets. PointsBall winnings increase with time, starting at 20 and going up to 1 million before the count resets. There's no way to tell how much you win until the winner is chosen, which adds to the fun!
 
 PM commands
 -----------
