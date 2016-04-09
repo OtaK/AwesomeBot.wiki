@@ -141,6 +141,12 @@ Without any parameters, this command fetches the Forbes Quote of the Day. Otherw
 I like Pizza
   - @you
 ```
+### reddit
+**Usage:** `reddit <subreddit> [<count 1-5>]`
+Will post the top 1-5 posts in the hot section of a Reddit subreddit in the chat
+
+###
+
 
 PM commands
 -----------
