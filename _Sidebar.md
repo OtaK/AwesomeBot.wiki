@@ -1,7 +1,9 @@
 **AwesomeBot v3.3.7**
 
 [[Home]]  
+[[Setup]]  
 [[Commands]]  
-&nbsp;&nbsp;&nbsp;[[about]]  
+[[Configuration]]  
+[[Extensions]]  
 
 *Maintained by BitQuote*
