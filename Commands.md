@@ -134,6 +134,14 @@ We'll also take this opportunity to describe the AwesomePoints karma system. Thi
 
 Another way to get points is by winning the PointsBall lottery. Use `points lottery` to buy a ticket, which costs 500 points. You can buy as many tickets as you wish, only limited by the number of points you have. You can use `points lottery end` to choose the lottery winner immediately or wait an hour. There are some restrictions on this, though. There must be at least one other person who bought a lottery ticket and the winner cannot be a blocked user, so try not to spam when buying tickets. PointsBall winnings increase with time, starting at 20 and going up to 1 million before the count resets. There's no way to tell how much you win until the winner is chosen, which adds to the fun!
 
+### quote
+Without any parameters, this command fetches the Forbes Quote of the Day. Otherwise, it will write what you say as a quote. For example, `quote I like pizza` will result in:
+
+```
+I like Pizza
+  - @you
+```
+
 PM commands
 -----------
 The following commands work via PMing the bot on Discord. Tagging the bot is not necessary.
