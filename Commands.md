@@ -24,11 +24,11 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [points](#points)        | A quick way to get the number of points for a user
 | [profile](#profile)      | An all-in-one command to view or set information about users
 | [quote](#quote)          | Get the Forbes Quote of the Day as well as the author and URL, or creates a quote from yourself
-| [[reddit]]               | Gets the top 1-5 HOT posts from a given sub on Reddit
-| [[remindme]]             | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
-| [[roll]]                 | Generate a random number. Without any parameters, this will roll a 6-sided die
-| [[rss]]                  | Gets 1-5 entries from the provided RSS feed
-| [[search]]               | Searches Google for a given query; returns the top 1-5 hits
+| [reddit](#reddit)        | Gets the top 1-5 HOT posts from a given sub on Reddit
+| [remindme](#remindme)    | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
+| [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
+| [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
+| [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
 | [[stats]]                | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [[stock]]                | Fetches basic information about a stock symbol from Yahoo! Finance
 | [[tag]]                  | A quick snippet response system, inspired by the command in 42
@@ -142,11 +142,29 @@ I like Pizza
   - @you
 ```
 ### reddit
-**Usage:** `reddit <subreddit> [<count 1-5>]`
-Will post the top 1-5 posts in the hot section of a Reddit subreddit in the chat
+**Usage:** `reddit <subreddit> [<count>]`
 
-###
+Fetches the *n* HOT posts from a given subreddit. If `count` is not provided or is not within 1 and 5, *n* defaults to 5. When providing the subreddit, exclude `/r/` from the name. The response will include the score, title, poster, and link for each result.
 
+### remindme
+**Usage:** `remindme <numerical quantity> <"d", "h", "m", or "s"> <note>` or `remindme to <note> in <numerical quantity> <"d", "h", "m", or "s">`
+
+Sets a reminder to do something in a given amount of time. You'll get the reminder via PM. Reminders are persistent across bot restarts. Make sure to use the above syntax. *It's that simple.*
+
+### roll
+**Usage:** `roll [<minimum number inclusive>] [<maximum number inclusive>]`
+
+The roll command generates a random number. Without any parameters, it will roll a 6-sided die. Otherwise, include a minimum integer and maximum integer as the range for the random number.
+
+### rss
+**Usage:** `rss <feed name> [<count>]`
+
+Gets the top *n* articles from an RSS feed. Feeds are registered per-server, with the one default being `gnews` for Google News. Bot admins may have added additional RSS feeds in the server; you can view these in the help command. You can also provide a full RSS feed URL for other feeds. Count is a value between 1-5 and defaults to 5 if it is not provided. The response for this command will include the title of each RSS article.
+
+### search
+**Usage:** `search <query> [<count>]`
+
+Have you ever been too lazy to switch out of Discord and Google something? AwesomeBot saves the day! This command allows you to retrieve *n* results from Google for a given query. Use `count` to specify the number of hits to return (1-5), or exclude it to use the default of 5.
 
 PM commands
 -----------
