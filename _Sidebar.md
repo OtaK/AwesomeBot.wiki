@@ -1,3 +1,7 @@
+**AwesomeBot v3.3.7**
+
 [[Home]]  
 [[Commands]]  
-&nbsp;&nbsp;[[about]]  
+&nbsp;&nbsp;&nbsp;[[about]]  
+
+*Maintained by BitQuote*
