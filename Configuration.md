@@ -1,6 +1,8 @@
-The AwesomeBot configuration page is where you configure the bots settings for the usage on your server.
-To get to the configuration page use the command
-`config [<server name>]`
+Admin Console
+-------------
+
+The AwesomeBot configuration page is where you configure the bot's settings for the usage on your server.
+To get to the configuration page use the command `config <server name>`.
 
 ### Bot Admin
 ![Bot Admins](http://i.imgur.com/1rYuiFb.png)
@@ -41,5 +43,3 @@ You can add custom functionality to the bot without having to host your own bot 
 ![Footer](http://i.imgur.com/QzNS1YC.png)
 
 Here you can refresh the server settings, change the config panels theme and also securely log out.
-
-_By [tinytaco](www.twitter.com/tinytaco8)_
