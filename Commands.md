@@ -29,7 +29,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
-| [[stats]]                | Shows the most active members, richest users, most played games, and most used commands on the server for this week
+| [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [[stock]]                | Fetches basic information about a stock symbol from Yahoo! Finance
 | [[tag]]                  | A quick snippet response system, inspired by the command in 42
 | [[trivia]]               | AwesomeTrivia, a fun question-and-answer group quiz game
@@ -134,6 +134,13 @@ We'll also take this opportunity to describe the AwesomePoints karma system. Thi
 
 Another way to get points is by winning the PointsBall lottery. Use `points lottery` to buy a ticket, which costs 500 points. You can buy as many tickets as you wish, only limited by the number of points you have. You can use `points lottery end` to choose the lottery winner immediately or wait an hour. There are some restrictions on this, though. There must be at least one other person who bought a lottery ticket and the winner cannot be a blocked user, so try not to spam when buying tickets. PointsBall winnings increase with time, starting at 20 and going up to 1 million before the count resets. There's no way to tell how much you win until the winner is chosen, which adds to the fun!
 
+### profile
+**Usage:** `profile <username, "role", or "color"> [<role name or hex code>]`
+
+This is the all-in-one command to view and set information about users. If no parameters are provided, it will show your user profile. This includes ID, avatar URL, points, strikes, the time you joined the server, when you last opened Discord, and any custom information you have set. If the parameter is a username or tag, a similar profile will be shown for the desired member.
+
+The `role` option allows you to set a custom role on the server if the bot has the necessary permissions. This will not elevate *your* permissions, but it servers as an equivalent to a flair. Use `profile role <role name>` to set, ensuring that the role you want is not already taken. Similarly, the `color` option allows you to set a custom color for yourself. Instead of a role name, provide a hex code preceded by `#`. For example: `profile color #FFFFFF` to set your color to white.
+
 ### quote
 Without any parameters, this command fetches the Forbes Quote of the Day. Otherwise, it will write what you say as a quote. For example, `quote I like pizza` will result in:
 
@@ -141,6 +148,7 @@ Without any parameters, this command fetches the Forbes Quote of the Day. Otherw
 I like Pizza
   - @you
 ```
+
 ### reddit
 **Usage:** `reddit <subreddit> [<count>]`
 
@@ -165,6 +173,11 @@ Gets the top *n* articles from an RSS feed. Feeds are registered per-server, wit
 **Usage:** `search <query> [<count>]`
 
 Have you ever been too lazy to switch out of Discord and Google something? AwesomeBot saves the day! This command allows you to retrieve *n* results from Google for a given query. Use `count` to specify the number of hits to return (1-5), or exclude it to use the default of 5.
+
+### stats
+**Usage:** `stats [clear]`
+
+The stats command is the frontend for the AwesomeBot's comprehensive stats system. It shows the most active members, richest members (by points), most played games, and bot command usage on the server in the past week. If you are a bot admin, you can use the `clear` option to reset stats.
 
 PM commands
 -----------
