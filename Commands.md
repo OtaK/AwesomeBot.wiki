@@ -36,10 +36,10 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [twitter](#twitter)      | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
 | [urban](#urban)          | Defines the given word from Urban Dictionary
 | [weather](#weather)      | Gets the current weather and forecast for the given location from MSN Weather
-| [[wiki]]                 | Shows the first three paragraphs of the Wikipedia article matching the given search query
-| [[wolfram]]              | Displays an entire Wolfram\|Alpha knowledge page about a given topic or person
-| [[year]]                 | Displays the exact amount of time until next year!
-| [[youtube]]              | Gets a YouTube link with the given query, including channels, videos, and playlists
+| [wiki](#wiki)            | Shows the first three paragraphs of the Wikipedia article matching the given search query
+| [wolfram](#wolfram)      | Displays an entire Wolfram\|Alpha knowledge page about a given topic or person
+| [year](#year)            | Displays the exact amount of time until next year!
+| [youtube](#youtube)      | Gets a YouTube link with the given query, including channels, videos, and playlists
 
 Anything else will be passed to the active chatterbot, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
 
