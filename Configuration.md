@@ -22,18 +22,35 @@ Admin Console
 
 The AwesomeBot admin console allows you to configure the bot's settings for usage on any server where you are one of his admins. By default, anyone with permission to ban users is added as an admin. To access the configuration page, use the command `config <server name>`.
 
+In this section, we'll examine each section of the admin console and explain how to use it.
+
+### Header
+
+![example header](http://i.imgur.com/GXjzp7W.png)
+
+The header is pretty simple; it shows how long ago the bot was added to the server and gives you an option to remove the bot from the server.
+
 ### Bot Admins
-![bot admins interface](http://i.imgur.com/1rYuiFb.png)
+
+![example admins list](http://i.imgur.com/SWTfrJH.png)
 
 Here you can add/remove bot admins (you can't remove yourself or the server owner). Admins can configure the bot on the server, clear stats, close polls/trivia games, and use the [strikes system](#strikes).
 
 ### Blocked Members
-![Blocked Members](http://i.imgur.com/vZMdGDn.png)
 
-You can add or remove blocked members who will not be able to use any AwesomeBot commands. Great for users who abuse AwesomeBot commands.
+![example blocked list](http://i.imgur.com/28kT4v0.png)
+
+Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer.
+
+### Strikes
+
+In the past, server mods have had to either remember which members have violated the rules or keep track with a spreadsheet - but those solutions are cumbersome and often ineffective. AwesomeBot provides a strikes system for admins to easily keep track of who's breaking the rules in a semi-private way. Strikes are automatically added for spam/NSFW violations (if enabled) and are shown in each member's profile. You can add/remove a strike in the main chat by using `@user strike+` or `@user strike-`, or use the buttons in the web interface:
+
+![example strikes list](http://i.imgur.com/Mdvjnvv.png)
 
 ### Command Settings
-![Command Settings](http://i.imgur.com/GPJxG2i.png)
+
+![command settings list](http://i.imgur.com/GPJxG2i.png)
 
 Here you can enable/disable any commands that you don't want to be used. You can also choose custom presets, which keep AwesomeBot's core commands but removes bulk.
 
