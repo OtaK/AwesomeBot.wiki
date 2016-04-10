@@ -236,15 +236,29 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 
 | Command | Description
 |:--------:| -----------
-| [[config]]   | Provides a link to the online settings page for a server or the bot in general
-| [[mentions]] | Lists the messages in which you have been tagged in the past week
-| [[pmmentions]] | Toggles the option to have messages in which you are tagged be sent to you via PM
-| [[poll]]     | Starts a new poll in the main chat
-| [[profile]]  | Adds a value in your user profile
-| [remindme](#remindme) | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
-| [[say]]      | Says something in the main chat
-| [[vote]]     | Discreetly votes on a poll in the main chat
+| [config](#config)       | Provides a link to the online settings page for a server or the bot in general
+| [mentions](#mentions)   | Lists the messages in which you have been tagged in the past week
+| [pmmentions](#pmmentions) | Toggles the option to have messages in which you are tagged be sent to you via PM
+| [poll](#poll)           | Starts a new poll in the main chat
+| [profile](#profile-pm)  | Adds a value in your user profile
+| [remindme](#remindme)   | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
+| [say](#say-pm)          | Says something in the main chat
+| [vote](#vote)           | Discreetly votes on a poll in the main chat
+
+### config
+
+### mentions
+
+### pmmentions
+
+### poll
 
 ### profile (PM)
+
+### remindme
+
+### say (PM)
+
+### vote
 
 Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
