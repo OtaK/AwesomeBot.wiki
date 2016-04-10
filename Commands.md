@@ -33,9 +33,9 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
 | [trivia](#trivia)        | AwesomeTrivia, a fun question-and-answer group quiz game
-| [[twitter]]              | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
-| [[urban]]                | Defines the given word from Urban Dictionary
-| [[weather]]              | Gets the current weather and forecast for the given location from MSN Weather
+| [twitter](#twitter)      | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
+| [urban](#urban)          | Defines the given word from Urban Dictionary
+| [weather](#weather)      | Gets the current weather and forecast for the given location from MSN Weather
 | [[wiki]]                 | Shows the first three paragraphs of the Wikipedia article matching the given search query
 | [[wolfram]]              | Displays an entire Wolfram\|Alpha knowledge page about a given topic or person
 | [[year]]                 | Displays the exact amount of time until next year!
@@ -195,6 +195,40 @@ Inspired by the tag command in the 42 bot, this command provides access to a dat
 **Usage:** `trivia <start, end, next, or answer> [<question set to use>]`
 
 One of AwesomeBot's best features is its fun, built-in group trivia game. You can start a game in a public channel with `trivia start` (to use the default set) or `trivia start <question set name>` (to use a custom set; a list of custom sets is available in the help command). Once started, you can use `trivia next` to skip `trivia <answer>` to provide a response. Your answer doesn't have to match the real answer exactly, but should be within a few characters' difference. You'll be awarded 5 points for each correct answer. Once you're done, use `trivia end` to view your group score.
+
+### twitter
+**Usage:** `twitter <username> [<count>]`
+
+The Twitter command uses [TwitRSS.me](http://twitrss.me/) to fetch a Twitter user's timeline. By default, 5 tweets are returned, but you can include the `count` parameter set a value between 1 and 5.
+
+### urban
+**Usage:** `urban <word>`
+
+If you've ever wanted to quickly grab a definition, this command is for you! It shows the community-sourced definition of the given word/phrase and its score.
+
+### weather
+**Usage:** `weather <location> [<"F" or "C">]`
+
+This command gets the current weather conditions and forecast from MSN Weather for the provided location, including temperature, wind speed, and precipitation. If you wish, you can add `F` or `C` as an option at the end of the command to change the temperature units.
+
+### wiki
+**Usage:** `wiki <article name>`
+
+Well, this is pretty simple: this command fetches the first 3 paragraphs of a Wikipedia article. Make your query as specific as possible.
+
+### wolfram
+**Usage:** `wolfram <query`
+
+For more detailed information than a Wikipedia article, you can use the wolfram command to get the full Wolfram|Alpha result for a query. This includes all sections and images.
+
+### year
+
+The *precise* time until next year!
+
+### youtube
+**Usage:** `youtube <search term(s)>`
+
+This command searches YouTube for the provided keyword(s) and return the first result, which could be a video, playlist, or channel. Discord will allow you to play videos inline.
 
 PM commands
 -----------
