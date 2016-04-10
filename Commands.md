@@ -30,9 +30,9 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
-| [[stock]]                | Fetches basic information about a stock symbol from Yahoo! Finance
-| [[tag]]                  | A quick snippet response system, inspired by the command in 42
-| [[trivia]]               | AwesomeTrivia, a fun question-and-answer group quiz game
+| [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
+| [tag](#tag)              | A quick snippet response system, inspired by the command in 42
+| [trivia](#trivia)        | AwesomeTrivia, a fun question-and-answer group quiz game
 | [[twitter]]              | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
 | [[urban]]                | Defines the given word from Urban Dictionary
 | [[weather]]              | Gets the current weather and forecast for the given location from MSN Weather
@@ -180,6 +180,21 @@ Have you ever been too lazy to switch out of Discord and Google something? Aweso
 The stats command is the frontend for the AwesomeBot's comprehensive stats system. It shows the most active members, richest members (by points), most played games, and bot command usage on the server in the past week. If you are a bot admin, you can use the `clear` option to reset stats. Here's an example of the stats command output:
 
 ![stats example](http://i.imgur.com/626FvXS.png)
+
+### stock
+**Usage:** `stock <symbol>`
+
+Fetches information about a given stock symbol from Yahoo! Finance. That's pretty much it.
+
+### tag
+**Usage:** `tag <key>|[<value or ".">]`
+
+Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`. Bot admins can delete all tags on the server with `tag clear`.
+
+### trivia
+**Usage:** `trivia <start, end, next, or answer> [<question set to use>]`
+
+One of AwesomeBot's best features is its fun, built-in group trivia game. You can start a game in a public channel with `trivia start` (to use the default set) or `trivia start <question set name>` (to use a custom set; a list of custom sets is available in the help command). Once started, you can use `trivia next` to skip `trivia <answer>` to provide a response. Your answer doesn't have to match the real answer exactly, but should be within a few characters' difference. You'll be awarded 5 points for each correct answer. Once you're done, use `trivia end` to view your group score.
 
 PM commands
 -----------
