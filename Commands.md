@@ -291,7 +291,7 @@ This command is an extension of the mentions command; it toggles the option to h
 
 Another one of AwesomeBot's best features is his ability to conduct live, in-chat polls; this command is the way to start one. Given that the bot admins in the server have enabled the poll option, you can provide the server name and channel name (exclude the `#`) as parameters to get started with creating a poll. You will be prompted for the title of the poll and the options. You can use the default yes/no option by responding with `.` or make your own, separated by commas. You can abort at any time with `poll close`, or use that same command to end the poll when everyone has voted. Here's an example of creating a poll:
 
-![poll example(http://i.imgur.com/5CPDr7T.png)
+![poll example](http://i.imgur.com/5CPDr7T.png)
 
 Once the poll has been started, you can [vote publicly](#vote) in the channel in which it was created *or* [discreetly via PM](#vote-pm).
 
