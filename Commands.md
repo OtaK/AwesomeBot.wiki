@@ -246,6 +246,9 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 | [vote](#vote)           | Discreetly votes on a poll in the main chat
 
 ### config
+**Usage:** `config [<server name>]`
+
+This command's sole purpose is to give you a link to the bot's web interface (the maintainer must have set this up). If you're the bot maintainer, use `config` without any parameters to access the [maintainer console](Configuration#maintainer-console). If you want to configure a single server, provide the exact server name as the parameter to access the [admin console](Configuration#admin-console).
 
 ### mentions
 
