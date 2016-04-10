@@ -177,7 +177,9 @@ Have you ever been too lazy to switch out of Discord and Google something? Aweso
 ### stats
 **Usage:** `stats [clear]`
 
-The stats command is the frontend for the AwesomeBot's comprehensive stats system. It shows the most active members, richest members (by points), most played games, and bot command usage on the server in the past week. If you are a bot admin, you can use the `clear` option to reset stats.
+The stats command is the frontend for the AwesomeBot's comprehensive stats system. It shows the most active members, richest members (by points), most played games, and bot command usage on the server in the past week. If you are a bot admin, you can use the `clear` option to reset stats. Here's an example of the stats command output:
+
+![stats example](http://i.imgur.com/626FvXS.png)
 
 PM commands
 -----------
