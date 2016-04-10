@@ -108,7 +108,7 @@ You can add custom functionality to the bot without having to host your own bot 
 
 ![web interface footer](http://i.imgur.com/B9nQy9F.png)
 
-Here you can refresh the server settings, change the theme of the interface, or log out.
+Here you can refresh settings, change the theme of the interface, or log out.
 
 Maintainer Console
 ------------------
