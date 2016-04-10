@@ -1,1 +1,0 @@
-**AwesomeBot is maintained by **@BitQuote**, built with NodeJS and discord.js. Parts of this wiki and many feature suggestions are from @tinytaco, @SuperLemrick, @rydgeback, @Shuttle099, @Gafanhotz, and @Enchanted13. 
