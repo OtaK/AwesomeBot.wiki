@@ -48,7 +48,7 @@ Giphy is the provider of ~~memes~~ GIFs in AwesomeBot. Click [here](http://api.g
 
 ### wolfram_app_id
 
-Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click !["get an AppID"](http://i.imgur.com/8euLlu1.png = 200x50) and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
+Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click !["get an AppID"](http://i.imgur.com/8euLlu1.png | height=25) and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
 
 Joining A Server
 ----------------
