@@ -196,7 +196,7 @@ Fetches information about a given stock symbol from Yahoo! Finance. That's prett
 ### tag
 **Usage:** `tag <key>|[<value or ".">]`
 
-Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`. Bot admins can delete all tags on the server with `tag clear`.
+Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
 
 ### trivia
 **Usage:** `trivia <start, end, next, or answer> [<question set to use>]`
