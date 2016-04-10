@@ -1,4 +1,6 @@
-This wiki page will guide you through setting up your own instance of AwesomeBot, from start to finish! If you're just looking to add AwesomeBot to your server, jump straight to [that section](#joining-a-server).
+This wiki page will guide you through setting up your own instance of AwesomeBot, from start to finish!
+
+But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but I've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands. If so, this guide is for you.
 
 Getting Started
 ----------------
@@ -48,28 +50,41 @@ Giphy is the provider of ~~memes~~ GIFs in AwesomeBot. Click [here](http://api.g
 
 ### wolfram_app_id
 
-Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click !["get an AppID"](http://i.imgur.com/8euLlu1.png | height=25) and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
+Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click "get an AppID" and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
+
+### openexchangerates_app_id
+
+AwesomeBot gets currency conversions from [Open Exchange Rates](https://openexchangerates.org/signup/free). Sign up for the Forever Free API plan and paste your APP ID into `auth.json`.
+
+The First Run
+-------------
+
+Now that `auth.json` is complete, there's just one more thing you need to setup. Find your personal Discord user ID by joining [our private server](https://discord.gg/0pRFCTcG2aIY53Jk) and using `@AwesomeBot profile`. Paste this into the `maintainer` section in `data/config.json`.
+
+Finally, you can start the bot by running `node start.js` in the bot directory!
 
 Joining A Server
 ----------------
 
-Setup is super simple, with **only 3 steps** to set it up!
+You'll notice that the bot, while up and running, is basically useless at this point. To *really* start using it, you have to add it to a server. To do that, find your bot's OAuth URL. It will look something like this:
 
-### Server Auth
-![Server Auth](http://i.imgur.com/HLur434.png)
+```
+https://discordapp.com/oauth2/authorize?&client_id=YOUR_BOTS_CLIENT_ID&scope=bot&permissions=0
+```
 
-[Click here](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) then find the server you wish to add it too (**you must have the manage server permission**) click 'Authorize' and the bot will be added!
+Make sure to replace `YOUR_BOTS_CLIENT_ID` with the Client ID found on your Discord bot app's info page. Go to the URL in a web browser, and you'll be able to add your bot to a server (**you must have the "Manage Server" permission**):
 
-### Config
-![Config](http://i.imgur.com/HooO6hJ.png)
+![server oauth](http://i.imgur.com/HLur434.png)
 
-Next, PM the bot with _config [server name]_, the bot will reply with a one-time use URL. Here you can change all of AwesomeBot's settings [more info here.](https://github.com/BitQuote/AwesomeBot/wiki/Configuration) Anytime you wish to use the panel again you'll need to use the 'config' command. 
+Click "Authorize" and you're ready to go! [Learn more about configuring the bot »](Configuration)
 
-### Server Role
-![Server Role](http://i.imgur.com/XQHu9T2.png)
+Hosting
+-------
 
-To use all of AwesomeBot's features and commands you must give it a few extra permissions. Create a new role and simply copy the permissions above.
+An important component of AwesomeBot is the web interface, where you can view the bot's status and configure him in general or in servers. If you're running the bot locally, the web interface is accessible at [localhost:8080](http://localhost:8080). However, running the bot locally is often impractical and unreliable (since your computer might not always be on).
 
-**And that's it!** You've setup the best Discord bot!
+We recommend hosting your bot on a cloud application hosting service. There are many available, ranging in price, including [Amazon AWS](https://aws.amazon.com/), [Google Cloud Platform](https://cloud.google.com/), [Heroku](https://www.heroku.com/), [Microsoft Azure](https://azure.microsoft.com/en-us/), and more. While these offer a robust feature set and high performance, they're often expensive and unnecessary simply for hosting a Discord bot. Instead, we suggest RedHat's [OpenShift](https://www.openshift.com/) service, which allows up to 3 applications for free with good uptime and reliable performance.
 
-_By [tinytaco](www.twitter.com/tinytaco8)_
+[This article](https://blog.openshift.com/run-your-nodejs-projects-on-openshift-in-two-simple-steps/) provides an easy-to-follow guide to hosting a NodeJS app (AwesomeBot uses NodeJS) on OpenShift. Also, make sure to use [this OpenShift cartridge](https://blog.openshift.com/run-your-nodejs-projects-on-openshift-in-two-simple-steps/) for an up-to-date NodeJS. You can get personal support on our [our private server](https://discord.gg/0pRFCTcG2aIY53Jk).
+
+Regardless of which hosting provider you choose, make sure to put the URL that points to the bot's web interface in the `hosting` section of `config.json`.
