@@ -109,3 +109,29 @@ You can add custom functionality to the bot without having to host your own bot 
 ![web interface footer](http://i.imgur.com/B9nQy9F.png)
 
 Here you can refresh the server settings, change the theme of the interface, or log out.
+
+Maintainer Console
+------------------
+
+The bot maintainer is the only user with access to the maintainer console (access it by PMing the bot `config`). It allows you to view overall command usage, add/remove servers, block users globally, and more.
+
+### Header
+
+![maintainer console header](http://i.imgur.com/acUE7Ll.png)
+
+The header for the maintainer console contains perhaps the most useful options:
+
+ - Click on the bot's username to change it
+ - Click on the bot game to change it
+ - Change the bot status with the dropdown
+ - Click on the bot's avatar to change it
+
+### Servers
+
+This section shows a list of every server the bot has joined, including the icon, owner, and ID. You also have the option to remove the bot from each server or clear the [stats](Commands#stats) there for the week.
+
+### Globally Blocked Users
+
+Users who are blocked globally cannot use the bot *anywhere*. That means all servers and PM. Bots are automatically added to the global blocklist and you can manually add extremely abusive users.
+
+### [Footer](#footer)
