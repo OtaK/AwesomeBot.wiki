@@ -28,6 +28,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [remindme](#remindme)    | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
+| [say](#say)              | Says something in the chat
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
@@ -35,6 +36,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [trivia](#trivia)        | AwesomeTrivia, a fun question-and-answer group quiz game
 | [twitter](#twitter)      | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
 | [urban](#urban)          | Defines the given word from Urban Dictionary
+| [vote](#vote)            | Votes on an active poll or shows ongoing results
 | [weather](#weather)      | Gets the current weather and forecast for the given location from MSN Weather
 | [wiki](#wiki)            | Shows the first three paragraphs of the Wikipedia article matching the given search query
 | [wolfram](#wolfram)      | Displays an entire Wolfram\|Alpha knowledge page about a given topic or person
@@ -169,6 +171,11 @@ The roll command generates a random number. Without any parameters, it will roll
 
 Gets the top *n* articles from an RSS feed. Feeds are registered per-server, with the one default being `gnews` for Google News. Bot admins may have added additional RSS feeds in the server; you can view these in the help command. You can also provide a full RSS feed URL for other feeds. Count is a value between 1-5 and defaults to 5 if it is not provided. The response for this command will include the title of each RSS article.
 
+### say
+**Usage:** `say <what you want the bot to say>`
+
+The say command makes the bot say something. This might seem useless, but if you delete the message with your command afterwards, it can give the impression that the bot is sentient ;)
+
 ### search
 **Usage:** `search <query> [<count>]`
 
@@ -205,6 +212,21 @@ The Twitter command uses [TwitRSS.me](http://twitrss.me/) to fetch a Twitter use
 **Usage:** `urban <word>`
 
 If you've ever wanted to quickly grab a definition, this command is for you! It shows the community-sourced definition of the given word/phrase and its score.
+
+### vote
+**Usage:** `vote [<no. of option>]`
+
+Before using this command, you must [start a poll](#poll) in the channel. Then, you can use the vote command without any parameters to show the current results, including the number of votes for each option and current winner. Or, you can provide the number of the option you want to vote for as a parameter. For example, in this poll:
+
+```
+What's your favorite flavor of ice cream?
+    0: Chocolate
+    1: Vanilla
+    2: Strawberry
+    3: Other
+```
+
+a vote for "Vanilla" would be: `vote 1`
 
 ### weather
 **Usage:** `weather <location> [<"F" or "C">]`
@@ -252,16 +274,40 @@ Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Clever
 
 This command's sole purpose is to give you a link to the bot's web interface (the maintainer must have set this up). If you're the bot maintainer, use `config` without any parameters to access the [maintainer console](Configuration#maintainer-console). If you want to configure a single server, provide the exact server name as the parameter to access the [admin console](Configuration#admin-console).
 
+Login is done using a token that is present in the URL that you will receive. You can either click the link or enter the token in the box on the status page. The timeout for each online console session is 3 minutes, so you must either logout or wait that time to use the command again.
+
 ### mentions
+**Usage:** `mentions <server name>`
+
+Shows the full list of messages in which you have been mentioned in the past week on the given server. This is a handy way to check the mentions you've missed since you were away. The list includes the content of the message, time it was sent, and author, sorted in reverse chronological order. When you use the command, the list is cleared until you are mentioned again.
 
 ### pmmentions
+**Usage:** `pmmentions <server name>`
+
+This command is an extension of the mentions command; it toggles the option to have messages in which you are mentioned sent to you via PM when you are offline. This is best used if you've muted a server and still want notifications or if you can't rely on Discord's push notification system. Running the command for the first time will turn this option on in the given server; running it again will turn it off again.
 
 ### poll
+**Usage:** `poll <server name> <channel name>`
+
+Another one of AwesomeBot's best features is his ability to conduct live, in-chat polls; this command is the way to start one. Given that the bot admins in the server have enabled the poll option, you can provide the server name and channel name (exclude the `#`) as parameters to get started with creating a poll. You will be prompted for the title of the poll and the options. You can use the default yes/no option by responding with `.` or make your own, separated by commas. You can abort at any time with `poll close`, or use that same command to end the poll when everyone has voted. Here's an example of creating a poll:
+
+![poll example(http://i.imgur.com/5CPDr7T.png)
+
+Once the poll has been started, you can [vote publicly](#vote) in the channel in which it was created *or* [discreetly via PM](#vote-pm).
 
 ### profile (PM)
+**Usage:** `profile <key>,<value or ".">`
 
-### remindme
+The profile PM command is how you add information to your [user profile](#profile). Separate the name of the section and the value with a comma. Once you've added a section, remove it by using `.` as the value.
+
+![profile (PM) example](http://i.imgur.com/bOLRbLe.png)
 
 ### say (PM)
+**Usage:** `say <server name> <channel name> <what to say>`
 
-### vote
+This command is an admin-only version of the [public say command](#say), useful for reminding members of the rules. Provide the server name and channel name (exclude the `#`) as the first two parameters and what you want the bot to say as the third parameter (you can use the usual Discord markdown syntax for this). The bot will speak in the main chat and other members will not be able to tell who sent the message.
+
+### vote (PM)
+**Usage:** `vote <server name> <channel name> <no. of option>`
+
+Sometimes, you don't want your vote on a (sensitive) poll to be public, and that's totally fine! With AwesomeBot, you can vote on a public poll via PM using this command. Provide the server name and channel name (exclude the `#`) as the first two parameters and the number of the option you want to vote for as the third parameter. Of course, you can only vote once, but you could use `.` as the third parameter here to remove your vote and then vote again.
