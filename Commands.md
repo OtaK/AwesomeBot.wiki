@@ -245,6 +245,8 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 | [say](#say-pm)          | Says something in the main chat
 | [vote](#vote)           | Discreetly votes on a poll in the main chat
 
+Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
+
 ### config
 **Usage:** `config [<server name>]`
 
@@ -263,5 +265,3 @@ This command's sole purpose is to give you a link to the bot's web interface (th
 ### say (PM)
 
 ### vote
-
-Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
