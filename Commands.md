@@ -217,7 +217,7 @@ This command gets the current weather conditions and forecast from MSN Weather f
 Well, this is pretty simple: this command fetches the first 3 paragraphs of a Wikipedia article. Make your query as specific as possible.
 
 ### wolfram
-**Usage:** `wolfram <query`
+**Usage:** `wolfram <query>`
 
 For more detailed information than a Wikipedia article, you can use the wolfram command to get the full Wolfram|Alpha result for a query. This includes all sections and images.
 
