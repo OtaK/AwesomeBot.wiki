@@ -36,4 +36,9 @@ If you want a stable bot, please use the [latest milestone release](https://gith
 
 ### Learn More
 
-This wiki provides all the info you need about AwesomeBot, including extended help for each command and documentation for extension and admin features.
+This wiki provides all the info you need about AwesomeBot, including extended help for each command and documentation for extension and admin features:
+
+1. [[Setup]]
+2. [[Commands]]
+3. [[Configuration]]
+4. [[Extensions]]
