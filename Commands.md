@@ -161,6 +161,8 @@ Fetches the *n* HOT posts from a given subreddit. If `count` is not provided or 
 
 Sets a reminder to do something in a given amount of time. You'll get the reminder via PM. Reminders are persistent across bot restarts. Make sure to use the above syntax. *It's that simple.*
 
+![remindme example](http://i.imgur.com/Y6KvkSD.png)
+
 ### roll
 **Usage:** `roll [<minimum number inclusive>] [<maximum number inclusive>]`
 
