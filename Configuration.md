@@ -1,13 +1,31 @@
+Server Role
+-----------
+
+When you add AwesomeBot to a server, we recommend that you give it a role with the following basic permissions:
+
+ - **Read Messages** so he can recognize commands
+ - **Send Messages** for responses to commands
+ - **Embed Links** to fetch info from around the web
+
+There are also a few extra permissions for additional functionality:
+
+ - **Read Message History** to use the archive and clean options in the admin console
+ - **Kick Members** for automatic spam and NSFW regulation (if enabled)
+ - **Manage Roles** to assign custom roles and colors to users
+
+Here's an example of the recommended permission set for AwesomeBot:
+
+![permission setup](http://i.imgur.com/80c5Ar8.png)
+
 Admin Console
 -------------
 
-The AwesomeBot configuration page is where you configure the bot's settings for the usage on your server.
-To get to the configuration page use the command `config <server name>`.
+The AwesomeBot admin console allows you to configure the bot's settings for usage on any server where you are one of his admins. By default, anyone with permission to ban users is added as an admin. To access the configuration page, use the command `config <server name>`.
 
-### Bot Admin
-![Bot Admins](http://i.imgur.com/1rYuiFb.png)
+### Bot Admins
+![bot admins interface](http://i.imgur.com/1rYuiFb.png)
 
-Here you can see the current bot admins who can access and change settings for the bot and you can also add and remove admins here too.
+Here you can add/remove bot admins (you can't remove yourself or the server owner). Admins can configure the bot on the server, clear stats, close polls/trivia games, and use the [strikes system](#strikes).
 
 ### Blocked Members
 ![Blocked Members](http://i.imgur.com/vZMdGDn.png)
