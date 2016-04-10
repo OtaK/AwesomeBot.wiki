@@ -40,7 +40,7 @@ Here you can add/remove bot admins (you can't remove yourself or the server owne
 
 ![example blocked list](http://i.imgur.com/28kT4v0.png)
 
-Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer.
+Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer (you can't unblock them).
 
 ### Strikes
 
@@ -48,33 +48,64 @@ In the past, server mods have had to either remember which members have violated
 
 ![example strikes list](http://i.imgur.com/Mdvjnvv.png)
 
+### RSS Feeds
+
+![rss feed list](http://i.imgur.com/BNjiY6v.png)
+
+Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.
+
 ### Command Settings
 
 ![command settings list](http://i.imgur.com/GPJxG2i.png)
 
-Here you can enable/disable any commands that you don't want to be used. You can also choose custom presets, which keep AwesomeBot's core commands but removes bulk.
+This section gives you precise control over every AwesomeBot command. You can enable/disable any commands that you don't want to be used server-wide. You can also choose custom presets, which keep AwesomeBot's core commands but removes bulk:
 
-### RSS Feeds
-![RSS Feeds](http://i.imgur.com/BNjiY6v.png)
-
-Here you can add custom RSS feeds that can be used in chat to fetch the latest posts from RSS Feeds. [Here is a great place to find custom feeds](https://www.repeatserver.com/RSSFeedList.aspx)
+ - **Full** enables *everything*
+ - **Lite** is the slimmest preset, enabling only media commands, reddit, the trivia game, and NSFW filter
+ - **Sense** keeps the useful commands and disables the bloat
+ - **Default** resets all configs for the server, so be careful when using it
 
 ### Management
-![Management](http://i.imgur.com/BNjiY6v.png)
 
-This is where you can enable the bot to act like a server moderator, enable messages when people join/leave the server, allow the spam filter to limit spam automatically by blocking users who spam commands, stop people from fetching NSFW content via the bot, allows you to clear a whole channel of messages or archive them.
+![management example](http://i.imgur.com/nUtzovY.png)
+
+This is where you can control AwesomeBot's moderation features on the server:
+
+ - **Member joined/left messages** are sent whenever a member is added, removed, banned, or unbanned.
+ - The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again.
+ - The **NSFW filter** works similarly to the spam filter, but checks for attempts to fetch inappropriate content through the bot. The full list of filtered words is available [here](https://github.com/BitQuote/AwesomeBot/blob/master/filter.json).
+ - The **new member greeting** is sent to users *via PM* immediately after they join the server. By default, it includes information about AwesomeBot and his help section, but admins can add a server-specific message.
+ - **Clean** allows you to clear the last *n* messages from the bot in a channel.
+ - **Archive** provides a JSON file of all of the last *n* messages in a channel.
 
 ### Trivia Sets
-![Trivia Sets](http://i.imgur.com/BNjiY6v.png)
 
-You can add custom trivia questions to be played in the AwesomeTrivia games. 2 'Trivia Packs' are already loaded and ready to play. For a custom set you need to provide a JSON file with a "name" and "stream", the latter being an array of objects, each with a "category", "question", and "answer".
+This section allows you to add custom question sets to AwesomeBot's excellent [live group trivia game](Commands#trivia). Upload a JSON file with the following format:
+
+```
+{
+  "name": "Example",
+  "stream": [
+    {
+      "category": "You Should Know This",
+      "question": "What is the meaning of life, the universe, and everything?",
+      "answer": "42"
+    },
+    {
+      "category": "You Should Know This",
+      "question": "Who is the creator of AwesomeBot?",
+      "answer": "BitQuote"
+    }
+  ]
+}
+```
 
 ### Extensions
-![Extensions](http://i.imgur.com/BNjiY6v.png)
 
-You can add custom functionality to the bot without having to host your own bot or modifying the core code. [Click here for more info](https://github.com/BitQuote/AwesomeBot#extensions)
+You can add custom functionality to the bot without having to host your own bot or modifying the core code. Upload a JSON file to the admin console, following the instructions [here](Extensions).
 
 ### Footer
-![Footer](http://i.imgur.com/QzNS1YC.png)
 
-Here you can refresh the server settings, change the config panels theme and also securely log out.
+![web interface footer](http://i.imgur.com/B9nQy9F.png)
+
+Here you can refresh the server settings, change the theme of the interface, or log out.
