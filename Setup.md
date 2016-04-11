@@ -44,15 +44,15 @@ In order to search images, you'll need to [create a Google Custom Search Engine 
 
 Paste the search engine ID into `auth.json`.
 
-### giphy_api_key
+### `giphy_api_key`
 
 Giphy is the provider of ~~memes~~ GIFs in AwesomeBot. Click [here](http://api.giphy.com/submit) and sign up for an API key. Use the same application name as your Discord bot app and select "search API"; you'll receive the key within minutes. Paste it into `auth.json`.
 
-### wolfram_app_id
+### `wolfram_app_id`
 
 Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click "get an AppID" and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
 
-### openexchangerates_app_id
+### `openexchangerates_app_id`
 
 AwesomeBot gets currency conversions from [Open Exchange Rates](https://openexchangerates.org/signup/free). Sign up for the Forever Free API plan and paste your APP ID into `auth.json`.
 
