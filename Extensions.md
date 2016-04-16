@@ -7,10 +7,11 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
 
  - `unirest`: lightweight HTTP request library
  - `imgur`: preauthenticated [imgur-node-api](https://www.npmjs.com/package/imgur-node-api) module
- - `image`: Google Image Search, usage `image(query, num, svrid, callback(url))`
+ - `image`: Google Image Search, usage `image(query, num, svrid, chid, callback(url))`
  - `rss`: [feed-read](https://www.npmjs.com/package/feed-read) module, usage `rss(svrid, url, svrid, callback(err, articles))`
  - `message`: (*not included for timer extensions*) full content of the message
  - `svrid`: the Discord ID of the server you're in
+ - `chid`: the Discord ID of the channel you're in
  - `selected`: (*for keyword extensions only*) the index of the match in the `key` array
  - `author`: (*not included for timer extensions*) tag for the sender
  - `setTimeout`, `JSON`, `Math`, `isNaN`, `Date`, `Array`, `Number`
