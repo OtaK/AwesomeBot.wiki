@@ -15,6 +15,7 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
  - `selected`: (*for keyword extensions only*) the index of the match in the `key` array
  - `author`: (*not included for timer extensions*) tag for the sender
  - `setTimeout`, `JSON`, `Math`, `isNaN`, `Date`, `Array`, `Number`
+ - `store`: an Array where you can save data
  - `send`: write final output to this
 
 You are responsible for validating applicable input and ensuring that the extension writes a value to `send` within 3 seconds.
