@@ -284,9 +284,11 @@ Login is done using a token that is present in the URL that you will receive. Yo
 Shows the full list of messages in which you have been mentioned in the past week on the given server. This is a handy way to check the mentions you've missed since you were away. The list includes the content of the message, time it was sent, and author, sorted in reverse chronological order. When you use the command, the list is cleared until you are mentioned again.
 
 ### pmmentions
-**Usage:** `pmmentions <server name>`
+**Usage:** `pmmentions [<server name>]`
 
 This command is an extension of the mentions command; it toggles the option to have messages in which you are mentioned sent to you via PM when you are offline. This is best used if you've muted a server and still want notifications or if you can't rely on Discord's push notification system. Running the command for the first time will turn this option on in the given server; running it again will turn it off again.
+
+Without any parameters, this command will *toggle* the option in all servers and display your current configuration.
 
 ### poll
 **Usage:** `poll <server name> <channel name>`
