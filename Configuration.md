@@ -75,6 +75,7 @@ This is where you can control AwesomeBot's moderation features on the server:
  - The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again.
  - The **NSFW filter** works similarly to the spam filter, but checks for attempts to fetch inappropriate content through the bot. The full list of filtered words is available [here](https://github.com/BitQuote/AwesomeBot/blob/master/filter.json).
  - The **new member greeting** is sent to users *via PM* immediately after they join the server. By default, it includes information about AwesomeBot and his help section, but admins can add a server-specific message.
+ - If there are ongoing polls or trivia games in the server, you can end them.
  - **Clean** allows you to clear the last *n* messages from the bot in a channel.
  - **Archive** provides a JSON file of all of the last *n* messages in a channel.
 
