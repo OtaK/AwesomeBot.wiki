@@ -135,4 +135,8 @@ This section shows a list of every server the bot has joined, including the icon
 
 Users who are blocked globally cannot use the bot *anywhere*. That means all servers and PM. Bots are automatically added to the global blocklist and you can manually add extremely abusive users.
 
+### Files
+
+This section gives you links to download all the files in the data folder, in case you need it.
+
 ### [Footer](#footer)
