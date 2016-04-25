@@ -7,13 +7,28 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
 
  - `unirest`: lightweight HTTP request library
  - `imgur`: preauthenticated [imgur-node-api](https://www.npmjs.com/package/imgur-node-api) module
+ - `gif`: Giphy search, usage `gif(query, callback(url), rating)`
  - `image`: Google Image Search, usage `image(query, num, svrid, chid, callback(url))`
  - `rss`: [feed-read](https://www.npmjs.com/package/feed-read) module, usage `rss(svrid, url, svrid, callback(err, articles))`
  - `message`: (*not included for timer extensions*) full content of the message
- - `svrid`: the Discord ID of the server you're in
- - `chid`: the Discord ID of the channel you're in
+ - `svr`: ```{
+               name: name of the server you're in,
+               id: Discord ID of the server you're in,
+               icon: URL for server icon, may be null
+             }```
+ - `ch`: ```{
+               name: name of the channel you're in,
+               id: Discord ID of the channel you're in
+             }```
+ - `author`: (*not included for timer extensions*)
+             ```{
+               username: name of sender,
+               id: Discord ID of sender,
+               icon: URL for user avatar, may be null
+             }```
  - `selected`: (*for keyword extensions only*) the index of the match in the `key` array
- - `author`: (*not included for timer extensions*) tag for the sender
+ - `prettyDate`: provide a Date object, returns nicely formatted string
+ - `secondsToString`: provide *n* seconds, returns nicely formatted string
  - `setTimeout`, `JSON`, `Math`, `isNaN`, `Date`, `Array`, `Number`
  - `store`: an Array where you can save data
  - `send`: write final output to this
