@@ -60,7 +60,7 @@ You can use [this website](http://javascriptcompressor.com/) to stringify your c
     "key": ["praise duarte"],
     "case": false,
     "channels": ["circlejerk"],
-    "process": "image('matias duarte', Math.floor(Math.random() * (19 - 0 + 1)) + 0, svrid, function(img) {imgur.upload(img, function(error, res) {if(error) {send = img;} else {send = res.data.link;}});});"
+    "process": "image('matias duarte', Math.floor(Math.random() * (19 - 0 + 1)) + 0, svr.id, ch.id, function(img) {imgur.upload(img, function(error, res) {if(error) {send = img;} else {send = res.data.link;}});});"
 }
 ```
 *If you don't know who [DuARTe](https://en.wikipedia.org/wiki/Mat%C3%ADas_Duarte) is, head over to [/r/acj](https://www.reddit.com/r/androidcirclejerk)*
