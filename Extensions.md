@@ -11,7 +11,8 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
  - `image`: Google Image Search, usage `image(query, num, svrid, chid, callback(url))`
  - `rss`: [feed-read](https://www.npmjs.com/package/feed-read) module, usage `rss(svrid, url, svrid, callback(err, articles))`
  - `message`: (*not included for timer extensions*) full content of the message
- - `svr`: ```{
+ - `svr`: ```
+             {
                name: name of the server you're in,
                id: Discord ID of the server you're in,
                icon: URL for server icon, may be null
