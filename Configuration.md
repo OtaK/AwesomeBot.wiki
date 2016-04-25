@@ -67,12 +67,12 @@ This section gives you precise control over every AwesomeBot command. You can en
 
 ### Management
 
-![management example](http://i.imgur.com/nUtzovY.png)
+![management example](http://i.imgur.com/BUEp62D.png)
 
 This is where you can control AwesomeBot's moderation features on the server:
 
  - **Member joined/left messages** are sent whenever a member is added, removed, banned, or unbanned.
- - The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again.
+ - The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again. You can change the sensitivity, too!
  - The **NSFW filter** works similarly to the spam filter, but checks for attempts to fetch inappropriate content through the bot. The full list of filtered words is available [here](https://github.com/BitQuote/AwesomeBot/blob/master/filter.json).
  - The **new member greeting** is sent to users *via PM* immediately after they join the server. By default, it includes information about AwesomeBot and his help section, but admins can add a server-specific message.
  - If there are ongoing polls or trivia games in the server, you can end them.
