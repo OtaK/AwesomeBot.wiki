@@ -24,7 +24,8 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
              ```{
                username: name of sender,
                id: Discord ID of sender,
-               icon: URL for user avatar, may be null
+               avatar: URL for user avatar, may be null,
+               mention: Discord tag of sender
              }```
  - `selected`: (*for keyword extensions only*) the index of the match in the `key` array
  - `prettyDate`: provide a Date object, returns nicely formatted string
