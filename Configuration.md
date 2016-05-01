@@ -26,37 +26,37 @@ In this section, we'll examine each section of the admin console and explain how
 
 ### Header
 
-![example header](http://i.imgur.com/GXjzp7W.png)
+![example header](http://i.imgur.com/1K2pHg4.png)
 
 The header is pretty simple; it shows how long ago the bot was added to the server and gives you an option to remove the bot from the server.
 
+The upper-right buttons allow you to change the page theme, get help with the admin console (this page), or logout.
+
 ### Bot Admins
 
-![example admins list](http://i.imgur.com/SWTfrJH.png)
+![example admins list](http://i.imgur.com/XSl2U7P.png)
 
 Here you can add/remove bot admins (you can't remove yourself or the server owner). Admins can configure the bot on the server, clear stats, close polls/trivia games, and use the [strikes system](#strikes).
 
 ### Blocked Members
 
-![example blocked list](http://i.imgur.com/28kT4v0.png)
+![example blocked list](http://i.imgur.com/zerj9wH.png)
 
-Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer (you can't unblock them).
+Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer (you can't unblock them, and they're usually bots).
 
 ### Strikes
 
 In the past, server mods have had to either remember which members have violated the rules or keep track with a spreadsheet - but those solutions are cumbersome and often ineffective. AwesomeBot provides a strikes system for admins to easily keep track of who's breaking the rules in a semi-private way. Strikes are automatically added for spam/NSFW violations (if enabled) and are shown in each member's profile. You can add, remove, and view strikes in the admin console web interface:
 
-![example strikes list](http://i.imgur.com/Mdvjnvv.png)
+![example strikes list](http://i.imgur.com/tTur8pQ.png)
 
-### RSS Feeds
+The add button allows you create a new strike for a user, and the view button lists strikes, as seen below:
 
-![rss feed list](http://i.imgur.com/BNjiY6v.png)
-
-Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.
+![strikes for a user](http://i.imgur.com/MgGtFzk.png)
 
 ### Command Settings
 
-![command settings list](http://i.imgur.com/GPJxG2i.png)
+![command settings list](http://i.imgur.com/tbMKjN8.png)
 
 This section gives you precise control over every AwesomeBot command. You can enable/disable any commands that you don't want to be used server-wide. You can also choose custom presets, which keep AwesomeBot's core commands but removes bulk:
 
@@ -64,20 +64,44 @@ This section gives you precise control over every AwesomeBot command. You can en
  - **Lite** is the slimmest preset, enabling only media commands, reddit, the trivia game, and NSFW filter
  - **Sense** keeps the useful commands and disables the bloat
  - **Default** resets all configs for the server, so be careful when using it
+ 
+You'll also notice a "command modifier" dropdown, which allows you to change how AwesomeBot detects commands. You can choose from `@AwesomeBot ping`, `!ping`, `+ping`, and more. *This option is not fully tested and may still have bugs. For a more reliable experience, use the default option.*
+
+### RSS Feeds
+
+![rss feed list](http://i.imgur.com/X0RdZID.png)
+
+Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
 
 ### Management
 
-![management example](http://i.imgur.com/BUEp62D.png)
+This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below.
 
-This is where you can control AwesomeBot's moderation features on the server:
+#### Member messages
 
- - **Member joined/left messages** are sent whenever a member is added, removed, banned, or unbanned.
- - The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again. You can change the sensitivity, too!
- - The **NSFW filter** works similarly to the spam filter, but checks for attempts to fetch inappropriate content through the bot. The full list of filtered words is available [here](https://github.com/BitQuote/AwesomeBot/blob/master/filter.json).
- - The **new member greeting** is sent to users *via PM* immediately after they join the server. By default, it includes information about AwesomeBot and his help section, but admins can add a server-specific message.
- - If there are ongoing polls or trivia games in the server, you can end them.
- - **Clean** allows you to clear the last *n* messages from the bot in a channel.
- - **Archive** provides a JSON file of all of the last *n* messages in a channel.
+AwesomeBot can display customized messages when a user has joined, left, been banned, unbanned, or even if they have gone offline/come online. You can add and remove greetings as you wish; `++` will be replaced with the username.
+
+![example new member messages](http://i.imgur.com/TBduc2T.png)
+
+You can also set a custom greeting that will be shown to new members *via PM* by filling in the large text box.
+
+![example newgreeting](http://i.imgur.com/d1o8cOM.png)
+
+#### Spam/NSFW Filter
+
+![spam and nsfw filter options](http://i.imgur.com/hCMRMsj.png)
+
+The **spam filter** checks for [similar](https://en.wikipedia.org/wiki/Levenshtein_distance) messages sent by the same user within 45 seconds. If 5 spam messages are sent, the user receives a warning and the admins are notified. If it happens again, the user is kicked or blocked (depending on whether the bot has the kick permission) and admins are notified again. You can change the sensitivity, too!
+
+The **NSFW filter** works similarly to the spam filter, but checks for attempts to fetch inappropriate content through the bot. The full list of filtered words is available [here](https://github.com/BitQuote/AwesomeBot/blob/master/filter.json).
+
+You can control both of these per-channel, which is great if you have a channel dedicated for spam or NSFW content.
+
+#### Clean and Archive
+
+![clean and archive](http://i.imgur.com/ItL7dJ2.png)
+
+**Clean** allows you to clear the last *n* messages from the bot in a channel. **Archive** provides a JSON file of all of the last *n* messages in a channel.
 
 ### Trivia Sets
 
@@ -105,12 +129,6 @@ This section allows you to add custom question sets to AwesomeBot's excellent [l
 
 You can add custom functionality to the bot without having to host your own bot or modifying the core code. Upload a JSON file to the admin console, following the instructions [here](Extensions).
 
-### Footer
-
-![web interface footer](http://i.imgur.com/B9nQy9F.png)
-
-Here you can refresh settings, change the theme of the interface, or log out.
-
 Maintainer Console
 ------------------
 
@@ -118,7 +136,7 @@ The bot maintainer is the only user with access to the maintainer console (acces
 
 ### Header
 
-![maintainer console header](http://i.imgur.com/acUE7Ll.png)
+![maintainer console header](http://i.imgur.com/DXToycs.png)
 
 The header for the maintainer console contains perhaps the most useful options:
 
@@ -126,6 +144,8 @@ The header for the maintainer console contains perhaps the most useful options:
  - Click on the bot game to change it
  - Change the bot status with the dropdown
  - Click on the bot's avatar to change it
+ 
+You can also use the top-right buttons to change the page theme, get help (this wiki page), or logout.
 
 ### Servers
 
@@ -137,6 +157,12 @@ Users who are blocked globally cannot use the bot *anywhere*. That means all ser
 
 ### Files
 
-This section gives you links to download all the files in the data folder, in case you need it.
+![files section](http://i.imgur.com/fBMyjhP.png)
 
-### [Footer](#footer)
+This section gives you links to download all the files in the data folder, in case you need it. 
+
+### BigMessage™
+
+![bigmessage input](http://i.imgur.com/uXUDGCp.png)
+
+With BigMessage™, you can easily send a message to all servers. This is great for announcements or status updates!

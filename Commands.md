@@ -260,16 +260,23 @@ The following commands work via PMing the bot on Discord. Tagging the bot is not
 
 | Command | Description
 |:--------:| -----------
+| [afk](#afk)             | Sets an AFK message to be shown when you are tagged
 | [config](#config)       | Provides a link to the online settings page for a server or the bot in general
 | [mentions](#mentions)   | Lists the messages in which you have been tagged in the past week
 | [pmmentions](#pmmentions) | Toggles the option to have messages in which you are tagged be sent to you via PM
 | [poll](#poll)           | Starts a new poll in the main chat
 | [profile](#profile-pm)  | Adds a value in your user profile
+| [reminders](#reminders) | Shows pending reminders and allows you to cancel
 | [remindme](#remindme)   | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [say](#say-pm)          | Says something in the main chat
 | [vote](#vote)           | Discreetly votes on a poll in the main chat
 
 Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot).
+
+### afk
+**Usage:** `afk <message>`
+
+Sometimes you know you're going to be away from keyboard (AFK) for some time and want to let others know if they tag you. With AwesomeBot, you can use the `afk` command to set a message (e.g. `afk doing the dishes`) via PM and when someone tags you in any server, they'll get: `@you is AFK: doing the dishes`. When you're back, use `afk .` to remove the message.
 
 ### config
 **Usage:** `config [<server name>]`
@@ -305,6 +312,11 @@ Once the poll has been started, you can [vote publicly](#vote) in the channel in
 The profile PM command is how you add information to your [user profile](#profile). Separate the name of the section and the value with a comma. Once you've added a section, remove it by using `.` as the value.
 
 ![profile (PM) example](http://i.imgur.com/bOLRbLe.png)
+
+### reminders
+**Usage:** `reminders [<reminder note to cancel>]
+
+Without any parameters, this command shows a list of pending reminders you've set along with how much time is remaining on them. If you provide the name of a reminder as the parameter, the bot will cancel it. 
 
 ### say (PM)
 **Usage:** `say <server name> <channel name> <what to say>`

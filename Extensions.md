@@ -11,26 +11,34 @@ Extensions are sandboxed and given 5 seconds to execute. They cannot store data 
  - `image`: Google Image Search, usage `image(query, num, svrid, chid, callback(url))`
  - `rss`: [feed-read](https://www.npmjs.com/package/feed-read) module, usage `rss(svrid, url, svrid, callback(err, articles))`
  - `message`: (*not included for timer extensions*) full content of the message
- - `svr`: ```{
-               name: name of the server you're in,
-               id: Discord ID of the server you're in,
-               icon: URL for server icon, may be null
-             }```
- - `ch`: ```{
-               name: name of the channel you're in,
-               id: Discord ID of the channel you're in
-             }```
- - `author`: (*not included for timer extensions*)
-             ```{
-               username: name of sender,
-               id: Discord ID of sender,
-               avatar: URL for user avatar, may be null,
-               mention: Discord tag of sender
-             }```
+ - `svr`:
+```
+{  
+    name: name of the server you're in,  
+    id: Discord ID of the server you're in,  
+    icon: URL for server icon, may be null  
+}
+```
+ - `ch`: 
+```
+{  
+    name: name of the channel you're in,  
+    id: Discord ID of the channel you're in  
+}
+```
+ - `author`: (*not included for timer extensions*)  
+```
+{  
+    username: name of sender,  
+    id: Discord ID of sender,  
+    avatar: URL for user avatar, may be null,  
+    mention: Discord tag of sender  
+}
+```
  - `selected`: (*for keyword extensions only*) the index of the match in the `key` array
  - `prettyDate`: provide a Date object, returns nicely formatted string
  - `secondsToString`: provide *n* seconds, returns nicely formatted string
- - `setTimeout`, `JSON`, `Math`, `isNaN`, `Date`, `Array`, `Number`
+ - `setTimeout`, `JSON`, `Math`, `isNaN`, `Date`, `Array`, `Number`, `RegExp`
  - `store`: an Array where you can save data
  - `send`: write final output to this
 
