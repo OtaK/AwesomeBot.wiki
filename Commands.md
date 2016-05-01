@@ -125,7 +125,9 @@ With the new Discord official API, bots cannot accept normal invites to servers.
 This command is very similar to the `/me` command in other bots. It's best used as a way to post a status. For instance, `me is going to bed` would produce `@you is going to bed`.
 
 ### ping
-The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](https://github.com/BitQuote/AwesomeBot/wiki/Status)
+The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)
+
+![ping command](http://i.imgur.com/el95JqH.png)
 
 ### points
 **Usage:** `points [<user, "me" or "lottery">]`
@@ -193,7 +195,9 @@ The stats command is the frontend for the AwesomeBot's comprehensive stats syste
 ### stock
 **Usage:** `stock <symbol>`
 
-Fetches information about a given stock symbol from Yahoo! Finance. That's pretty much it.
+Fetches information about a given stock symbol from Yahoo! Finance. That's pretty much it. Here's an example:
+
+![stock command example](http://i.imgur.com/9gfLGsT.png)
 
 ### tag
 **Usage:** `tag <key>|[<value or ".">]`
@@ -215,6 +219,8 @@ The Twitter command uses [TwitRSS.me](http://twitrss.me/) to fetch a Twitter use
 
 If you've ever wanted to quickly grab a definition, this command is for you! It shows the community-sourced definition of the given word/phrase and its score.
 
+![urban command example](http://i.imgur.com/Uk3xLfj.png)
+
 ### vote
 **Usage:** `vote [<no. of option>]`
 
@@ -235,10 +241,14 @@ a vote for "Vanilla" would be: `vote 1`
 
 This command gets the current weather conditions and forecast from MSN Weather for the provided location, including temperature, wind speed, and precipitation. If you wish, you can add `F` or `C` as an option at the end of the command to change the temperature units.
 
+![weather command example](http://i.imgur.com/nm9maqB.png)
+
 ### wiki
 **Usage:** `wiki <article name>`
 
 Well, this is pretty simple: this command fetches the first 3 paragraphs of a Wikipedia article. Make your query as specific as possible.
+
+![wiki command example](http://i.imgur.com/bHEAFFU.png)
 
 ### wolfram
 **Usage:** `wolfram <query>`
@@ -248,6 +258,8 @@ For more detailed information than a Wikipedia article, you can use the wolfram 
 ### year
 
 The *precise* time until next year!
+
+![year command](http://i.imgur.com/BeUyuNr.png)
 
 ### youtube
 **Usage:** `youtube <search term(s)>`
