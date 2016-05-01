@@ -125,7 +125,7 @@ With the new Discord official API, bots cannot accept normal invites to servers.
 This command is very similar to the `/me` command in other bots. It's best used as a way to post a status. For instance, `me is going to bed` would produce `@you is going to bed`.
 
 ### ping
-The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive.
+The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](https://github.com/BitQuote/AwesomeBot/wiki/Status)
 
 ### points
 **Usage:** `points [<user, "me" or "lottery">]`
