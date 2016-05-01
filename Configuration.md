@@ -34,13 +34,13 @@ The upper-right buttons allow you to change the page theme, get help with the ad
 
 ### Bot Admins
 
-![example admins list](http://i.imgur.com/XSl2U7P.png)
+![example admins list](http://i.imgur.com/iu86noG.png)
 
 Here you can add/remove bot admins (you can't remove yourself or the server owner). Admins can configure the bot on the server, clear stats, close polls/trivia games, and use the [strikes system](#strikes).
 
 ### Blocked Members
 
-![example blocked list](http://i.imgur.com/zerj9wH.png)
+![example blocked list](http://i.imgur.com/KVUQzU4.png)
 
 Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer (you can't unblock them, and they're usually bots).
 
@@ -48,7 +48,7 @@ Users who are on the blocked list cannot interact with AwesomeBot at all on the 
 
 In the past, server mods have had to either remember which members have violated the rules or keep track with a spreadsheet - but those solutions are cumbersome and often ineffective. AwesomeBot provides a strikes system for admins to easily keep track of who's breaking the rules in a semi-private way. Strikes are automatically added for spam/NSFW violations (if enabled) and are shown in each member's profile. You can add, remove, and view strikes in the admin console web interface:
 
-![example strikes list](http://i.imgur.com/tTur8pQ.png)
+![example strikes list](http://i.imgur.com/XMFxPmS.png)
 
 The add button allows you create a new strike for a user, and the view button lists strikes, as seen below:
 
@@ -56,7 +56,7 @@ The add button allows you create a new strike for a user, and the view button li
 
 ### Command Settings
 
-![command settings list](http://i.imgur.com/tbMKjN8.png)
+![command settings list](http://i.imgur.com/AFBtbOZ.png)
 
 This section gives you precise control over every AwesomeBot command. You can enable/disable any commands that you don't want to be used server-wide. You can also choose custom presets, which keep AwesomeBot's core commands but removes bulk:
 
@@ -69,7 +69,7 @@ You'll also notice a "command modifier" dropdown, which allows you to change how
 
 ### RSS Feeds
 
-![rss feed list](http://i.imgur.com/X0RdZID.png)
+![rss feed list](http://i.imgur.com/qPdDcgx.png)
 
 Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
 
@@ -157,7 +157,7 @@ Users who are blocked globally cannot use the bot *anywhere*. That means all ser
 
 ### Files
 
-![files section](http://i.imgur.com/fBMyjhP.png)
+![files section](http://i.imgur.com/b9XfwOt.png)
 
 This section gives you links to download all the files in the data folder, in case you need it. 
 
