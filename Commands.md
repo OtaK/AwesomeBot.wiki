@@ -1,7 +1,7 @@
 Listed on this page are the various commands that AwesomeBot contains, along with short descriptions of what those commands do. Click on a command name for detailed information on that command.
 
 ### How to Use Commands
-Public commands are available in any channel/server where the bot is connected. The bot will respond when the message begins with his mention, for example: `@AwesomeBot <command> <option1> <option2>`. For PM commands, simply start the message with the command name.
+Public commands are available in any channel/server where the bot is connected. The bot will respond when the message begins with his mention, for example: `@AwesomeBot <command> <option1> <option2>`. *This can be changed per-server, however. You can always use `@AwesomeBot help` to get the syntax for a specific server.* For PM commands, simply start the message with the command name.
 
 General Commands
 ----------------
