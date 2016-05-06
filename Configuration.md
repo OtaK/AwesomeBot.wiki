@@ -44,6 +44,8 @@ Here you can add/remove bot admins (you can't remove yourself or the server owne
 
 Users who are on the blocked list cannot interact with AwesomeBot at all on the server. This is a great way to prevent bot spam from abusive people. Members are automatically blocked for a second-time spam/NSFW violation (if enabled), and those identified with `(global)` have been blocked throughout AwesomeBot by the maintainer (you can't unblock them, and they're usually bots).
 
+You can also mute blocked members in certain channels. Click the blue mute button and select the channels in which you want to prevent the user from sending messages. Note that for this to work, AwesomeBot must have role management permissions on the server.
+
 ### Strikes
 
 In the past, server mods have had to either remember which members have violated the rules or keep track with a spreadsheet - but those solutions are cumbersome and often ineffective. AwesomeBot provides a strikes system for admins to easily keep track of who's breaking the rules in a semi-private way. Strikes are automatically added for spam/NSFW violations (if enabled) and are shown in each member's profile. You can add, remove, and view strikes in the admin console web interface:
@@ -53,6 +55,8 @@ In the past, server mods have had to either remember which members have violated
 The add button allows you create a new strike for a user, and the view button lists strikes, as seen below:
 
 ![strikes for a user](http://i.imgur.com/MgGtFzk.png)
+
+A timestamp is automatically added!
 
 ### Command Settings
 
@@ -79,7 +83,7 @@ This is where you can control AwesomeBot's moderation features on the server. Th
 
 #### Member messages
 
-AwesomeBot can display customized messages when a user has joined, left, been banned, unbanned, or even if they have gone offline/come online. You can add and remove greetings as you wish; `++` will be replaced with the username.
+AwesomeBot can display customized messages when a user has joined, left, been banned, unbanned, changed their username, or even if they have gone offline/come online. You can add and remove greetings as you wish; `++` will be replaced with the username. The dropdown selects the channel that the message will be shown in.
 
 ![example new member messages](http://i.imgur.com/TBduc2T.png)
 
@@ -102,6 +106,10 @@ You can control both of these per-channel, which is great if you have a channel 
 ![clean and archive](http://i.imgur.com/ItL7dJ2.png)
 
 **Clean** allows you to clear the last *n* messages from the bot in a channel. **Archive** provides a JSON file of all of the last *n* messages in a channel.
+
+#### Custom Colors and Roles
+
+If you've given AwesomeBot role management permissions on your server, you can allow users to set a custom color or role for themselves. You can select which roles members can join and whether custom roles can be created.
 
 ### Trivia Sets
 

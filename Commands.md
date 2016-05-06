@@ -12,6 +12,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [about](#about)          | Tells you all about the bot and where to get more info
 | [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
+| [choose](#choose)        | Randomly chooses from a set of options
 | [convert](#convert)      | Converts between units of measurement and currencies
 | [games](#games)          | Lists the games being played on this server in descending order
 | [gif](#gif)              | Gets a GIF from Giphy with the given tags
@@ -20,16 +21,18 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
 | [me](#me)                | This commands emulates the `/me` command in other bots
+| [meme](#meme)            | Generates a dank new meme
 | [ping](#ping)            | A useful command to tell if the bot is alive
 | [points](#points)        | A quick way to get the number of points for a user
 | [profile](#profile)      | An all-in-one command to view or set information about users
-| [quote](#quote)          | Get the Forbes Quote of the Day as well as the author and URL, or creates a quote from yourself
+| [quiet](#quiet)          | Turns off the bot in the channel
 | [reddit](#reddit)        | Gets the top 1-5 HOT posts from a given sub on Reddit
 | [remindme](#remindme)    | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
 | [say](#say)              | Says something in the chat
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
+| [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
@@ -61,6 +64,11 @@ To fetch an app link, send a message with `linkme <app name>` and the bot will s
 **Usage:** `chatterbot [switch]`
 
 Without any options, this commands shows the active chatterbot in this server, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku). If you are a bot admin, you can use the `switch` option to toggle between them.
+
+### choose
+**Usage:** `choose option1|option2|...`
+
+Sometimes you have a tough decision to make, and the best way out is to seek AwesomeBot's wisdom - use the choose command. Provide 2 or more options, separated by `|`, and AwesomeBot will randomly pick one.
 
 ### convert
 **Usage:** `convert <numerical quantity> <original unit> to <desired unit>`
@@ -124,6 +132,13 @@ With the new Discord official API, bots cannot accept normal invites to servers.
 
 This command is very similar to the `/me` command in other bots. It's best used as a way to post a status. For instance, `me is going to bed` would produce `@you is going to bed`.
 
+### meme
+**Usage:** `meme image name|top text|bottom text`
+
+Dank memes are loved by many, but there's never enough for everyone. With AwesomeBot, you can create new memes using the `meme` command. Provide the name of the meme image, top text, and bottom text as parameters separated by `|`. For example, you could use `meme one doesn't simply|one does not simply|defeat awesomebot`:
+
+![awesomebot meme](http://i.imgur.com/JO1vvz5.png)
+
 ### ping
 The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)
 
@@ -145,13 +160,10 @@ This is the all-in-one command to view and set information about users. If no pa
 
 The `role` option allows you to set a custom role on the server if the bot has the necessary permissions. This will not elevate *your* permissions, but it servers as an equivalent to a flair. Use `profile role <role name>` to set, ensuring that the role you want is not already taken. Similarly, the `color` option allows you to set a custom color for yourself. Instead of a role name, provide a hex code preceded by `#`. For example: `profile color #FFFFFF` to set your color to white.
 
-### quote
-Without any parameters, this command fetches the Forbes Quote of the Day. Otherwise, it will write what you say as a quote. For example, `quote I like pizza` will result in:
+### quiet
+**Usage:** `quiet <"all" or no. of seconds>`
 
-```
-I like Pizza
-  - @you
-```
+This command is admin-only. It allows you to turn the bot off the in the current channel, or all channels with the `all` option. Alternatively, use a number of seconds as the parameter to turn the bot off for that amount of time. You can turn the bot back on at any time with the `start` or `start all` commands.
 
 ### reddit
 **Usage:** `reddit <subreddit> [<count>]`
@@ -185,6 +197,11 @@ The say command makes the bot say something. This might seem useless, but if you
 
 Have you ever been too lazy to switch out of Discord and Google something? AwesomeBot saves the day! This command allows you to retrieve *n* results from Google for a given query. Use `count` to specify the number of hits to return (1-5), or exclude it to use the default of 5.
 
+### shorten
+**Usage:** `shorten <URL>`
+
+Quickly shorten URLs with this command. It's pretty simple: provide a full URL as the parameter to get a shortened goo.gl link, or provide a goo.gl URL to get the full target link.
+
 ### stats
 **Usage:** `stats [clear]`
 
@@ -202,7 +219,7 @@ Fetches information about a given stock symbol from Yahoo! Finance. That's prett
 ### tag
 **Usage:** `tag <key>|[<value or ".">]`
 
-Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
+Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`, as well as the name of any Twitch emote. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
 
 ### trivia
 **Usage:** `trivia <start, end, next, or answer> [<question set to use>]`
