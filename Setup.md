@@ -34,7 +34,7 @@ To get data from around the web, AwesomeBot needs access to quite a few APIs, as
 
 ### `google_api_key`
 
-This is necessary for image and YouTube search. Sign into your Google account and go to the [developer console](https://console.developers.google.com/). Click "create project" and use the same name as your Discord bot application. Make sure to add the "custom search" and "YouTube data" APIs to the project. Finally, go to the Credentials section and create an API key. Paste this value into `auth.json`.
+This is necessary for image and YouTube search. Sign into your Google account and go to the [developer console](https://console.developers.google.com/). Click "create project" and use the same name as your Discord bot application. Make sure to add the "custom search", "YouTube data", and "URL shortener" APIs to the project. Finally, go to the Credentials section and create an API key. Paste this value into `auth.json`.
 
 ### `custom_search_id`
 
