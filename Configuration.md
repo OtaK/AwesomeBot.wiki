@@ -12,6 +12,7 @@ There are also a few extra permissions for additional functionality:
  - **Read Message History** to use the archive and clean options in the admin console
  - **Kick Members** for automatic spam and NSFW regulation (if enabled)
  - **Manage Roles** to assign custom roles and colors to users
+ - **Manage Messages** to use the purge option in the admin console
 
 Here's an example of the recommended permission set for AwesomeBot:
 
@@ -87,7 +88,7 @@ AwesomeBot can display customized messages when a user has joined, left, been ba
 
 ![example new member messages](http://i.imgur.com/TBduc2T.png)
 
-You can also set a custom greeting that will be shown to new members *via PM* by filling in the large text box.
+You can also set a role automatically given to new members, or a custom greeting that will be shown to new members *via PM* by filling in the large text box.
 
 ![example newgreeting](http://i.imgur.com/d1o8cOM.png)
 
@@ -101,11 +102,15 @@ The **NSFW filter** works similarly to the spam filter, but checks for attempts 
 
 You can control both of these per-channel, which is great if you have a channel dedicated for spam or NSFW content.
 
-#### Clean and Archive
+#### Word Filter
+
+Right below the NSFW filter options you'll see a giant textbox. The words in entered here (separated by commas) are filtered in the server, meaning that users that use them in a message will be warned first and then blocked/kicked.
+
+#### Archive, Clean, and Purge
 
 ![clean and archive](http://i.imgur.com/ItL7dJ2.png)
 
-**Clean** allows you to clear the last *n* messages from the bot in a channel. **Archive** provides a JSON file of all of the last *n* messages in a channel.
+**Archive** provides a JSON file of all of the last *n* messages in a channel. **Clean** allows you to clear the last *n* messages from the bot in a channel. **Purge** clears the last *n* messages from all users in a channel.
 
 #### Custom Colors and Roles
 

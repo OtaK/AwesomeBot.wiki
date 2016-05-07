@@ -19,9 +19,11 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [help](#help)            | Shows the complete list of bot commands and features specific to this server or help for a single command
 | [image](#image)          | Searches Google Images with the given query and returns the first or a random result
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
+| [joke](#joke)            | Tells a random joke!
 | [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
 | [me](#me)                | This commands emulates the `/me` command in other bots
 | [meme](#meme)            | Generates a dank new meme
+| [messages](#messages)    | Shows the number of messages a user has sent in the past week
 | [ping](#ping)            | A useful command to tell if the bot is alive
 | [points](#points)        | A quick way to get the number of points for a user
 | [profile](#profile)      | An all-in-one command to view or set information about users
@@ -127,6 +129,9 @@ Much like the GIF command, the image command simply fetches the top Google Image
 ### join
 With the new Discord official API, bots cannot accept normal invites to servers. Instead, you can use this command (it does not take any parameters) to get the OAuth URL for the bot, which will allow you to add it one of your servers. Note that you must have the Manage Server permission in a server to add a bot to it.
 
+### joke
+This one is dead simple. Use the command and it will tell you a joke!
+
 ### me
 **Usage:** `me <what you're doing>`
 
@@ -138,6 +143,11 @@ This command is very similar to the `/me` command in other bots. It's best used 
 Dank memes are loved by many, but there's never enough for everyone. With AwesomeBot, you can create new memes using the `meme` command. Provide the name of the meme image, top text, and bottom text as parameters separated by `|`. For example, you could use `meme one doesn't simply|one does not simply|defeat awesomebot`:
 
 ![awesomebot meme](http://i.imgur.com/JO1vvz5.png)
+
+### messages
+**Usage:** `messages [<user or "me">]`
+
+This command is much like the `points` command, providing a simple way to check the number of messages you or another user have sent on the server in the past week. Use without a parameter or with `me` to check for yourself, or provide a username as the parameter.
 
 ### ping
 The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)

@@ -28,4 +28,4 @@ If you're a bot maintainer, you'll know that AwesomeBot has a sophisticated logg
 Servers
 -------
 
-The final section on the status page provides a list of the bot's servers, showing details about each. This includes the icon, name, owner, message count (from the past 24 hours), and number of members. Some servers might not be listed here if the admin has chosen to keep it private, but the badge next to the heading shows the total number of servers.
+The final section on the status page provides a list of the bot's servers, showing details about each. This includes the icon, name, owner, message count (from the past 24 hours), and number of members. Click on a heading in the table to sort by that field. Some servers might not be listed if the admin has chosen to keep it private, but the badge next to the heading shows the total number of servers.
