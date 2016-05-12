@@ -79,6 +79,10 @@ You'll also notice a "command modifier" dropdown, which allows you to change how
 
 Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
 
+### Auto-Translate
+
+With the introduction of the `translate` command in v3.3.18, you can now *automagically* translate messages from certain users who may have trouble with English. Select a member username and the source language code.
+
 ### Management
 
 This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below.
