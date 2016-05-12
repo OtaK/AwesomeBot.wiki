@@ -16,7 +16,7 @@ This is how extensions save data between runs. The `store` variable is an array 
  - **id**: AwesomeBot's Discord user ID
  - **avatar**: the URL of the bot's avatar (may be undefined)
  - _**sendMessage**_: function that takes a *message* and sends it in this channel
- - _**sendUser**_: function that takes a *usrid* and *message*, and sends to the user if they are on this server
+ - _**sendUser**_: function that takes a *usrid* and *message*, and sends to the user via PM if they are on this server
 
 ### `unirest`
 
