@@ -56,6 +56,12 @@ Wolfram|Alpha is a powerful resource and one of the most informative commands in
 
 AwesomeBot gets currency conversions from [Open Exchange Rates](https://openexchangerates.org/signup/free). Sign up for the Forever Free API plan and paste your APP ID into `auth.json`.
 
+### `microsoft_client_id` and `microsoft_client_secret`
+
+The translate command uses Microsoft's text translation API, but you must first create an application on MSDN. Register a new one [here](https://datamarket.azure.com/developer/applications/register), set a client ID, and paste it into `auth.json`. Also paste the auto-generated client secret.
+
+Once you're done with that, head over to the MDN Marketplace and subscribe to the [Microsoft Translator API](https://datamarket.azure.com/dataset/1899a118-d202-492c-aa16-ba21c33c06cb). You should probably choose the first option, which is free and does not require a credit card.
+
 The First Run
 -------------
 

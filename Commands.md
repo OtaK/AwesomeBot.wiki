@@ -14,6 +14,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [choose](#choose)        | Randomly chooses from a set of options
 | [convert](#convert)      | Converts between units of measurement and currencies
+| [eval](#eval)            | *Maintainer only:* executes some JS code
 | [games](#games)          | Lists the games being played on this server in descending order
 | [gif](#gif)              | Gets a GIF from Giphy with the given tags
 | [help](#help)            | Shows the complete list of bot commands and features specific to this server or help for a single command
@@ -38,6 +39,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
+| [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
 | [trivia](#trivia)        | AwesomeTrivia, a fun question-and-answer group quiz game
 | [twitter](#twitter)      | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
 | [urban](#urban)          | Defines the given word from Urban Dictionary
@@ -110,6 +112,11 @@ This command converts between units of measurement and currencies. Here's a list
 
 You can also use standard currency codes, with data provided by [Open Exchange Rates](https://openexchangerates.org/).
 
+### eval
+**Usage:** `eval <code>`
+
+*If you are the bot maintainer*, you can use this command to run some JS code for testing purposes. This is useful for live debugging.
+
 ### games
 Lists all of the games being played on the server in descending order of number of players. Also shown are the specific members playing each game and the cumulative time spent on each game in the past week.
 
@@ -147,7 +154,7 @@ Dank memes are loved by many, but there's never enough for everyone. With Awesom
 ### messages
 **Usage:** `messages [<user or "me">]`
 
-This command is much like the `points` command, providing a simple way to check the number of messages you or another user have sent on the server in the past week. Use without a parameter or with `me` to check for yourself, or provide a username as the parameter.
+This command is much like the `points` command, providing a simple way to check the number of messages you or another user have sent on the server in the past week. Use without a parameter to view the list for the entire server, use the `me` option to check for yourself, or provide a username as the parameter.
 
 ### ping
 The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)
@@ -229,7 +236,12 @@ Fetches information about a given stock symbol from Yahoo! Finance. That's prett
 ### tag
 **Usage:** `tag <key>|[<value or ".">]`
 
-Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are two built-in tags: `shrug` and `lenny`, as well as the name of any Twitch emote. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
+Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are a few built-in tags: `shrug`, `lenny`, some copypastas, and the name of any Twitch emote. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
+
+### translate
+**Usage:** `translate <text> <source lang> to <target lang>`
+
+Discord is a global service, with users speaking a variety of languages. This command allows you to easily translate a word or phrase from a given language to your native tongue. For example, `translate Gracias ES to EN` will return `Thank you`. You must use language codes (e.g. EN, ES, etc.) instead of the full language name.
 
 ### trivia
 **Usage:** `trivia <start, end, next, or answer> [<question set to use>]`
@@ -266,7 +278,7 @@ a vote for "Vanilla" would be: `vote 1`
 ### weather
 **Usage:** `weather <location> [<"F" or "C">]`
 
-This command gets the current weather conditions and forecast from MSN Weather for the provided location, including temperature, wind speed, and precipitation. If you wish, you can add `F` or `C` as an option at the end of the command to change the temperature units.
+This command gets the current weather conditions and forecast from MSN Weather for the provided location, including temperature, wind speed, and precipitation. If you wish, you can add `F` or `C` as an option at the end of the command to change the temperature units. You can set a default location by PMing the bot `profile Location,<city>`; then you can use the `weather` command without any parameters.
 
 ![weather command example](http://i.imgur.com/nm9maqB.png)
 
@@ -315,7 +327,7 @@ Anything else will be passed to [Cleverbot](https://en.wikipedia.org/wiki/Clever
 ### afk
 **Usage:** `afk <message>`
 
-Sometimes you know you're going to be away from keyboard (AFK) for some time and want to let others know if they tag you. With AwesomeBot, you can use the `afk` command to set a message (e.g. `afk doing the dishes`) via PM and when someone tags you in any server, they'll get: `@you is AFK: doing the dishes`. When you're back, use `afk .` to remove the message.
+Sometimes you know you're going to be away from keyboard (AFK) for some time and want to let others know if they tag you. With AwesomeBot, you can use the `afk` command to set a message (e.g. `afk doing the dishes`) via PM and when someone tags you in any server, they'll get: `@you is AFK: doing the dishes`. When you're back, use `afk .` to remove the message or just send a message in any server (and the AFK message will be auto-removed).
 
 ### config
 **Usage:** `config [<server name>]`

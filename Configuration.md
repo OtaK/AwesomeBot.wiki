@@ -9,10 +9,11 @@ When you add AwesomeBot to a server, we recommend that you give it a role with t
 
 There are also a few extra permissions for additional functionality:
 
- - **Read Message History** to use the archive and clean options in the admin console
+ - **Read Message History** to use the clean, purge, and archive options in the admin console
  - **Kick Members** for automatic spam and NSFW regulation (if enabled)
  - **Manage Roles** to assign custom roles and colors to users
  - **Manage Messages** to use the purge option in the admin console
+ - **Change Nickname** to set a custom name for the server
 
 Here's an example of the recommended permission set for AwesomeBot:
 
@@ -29,7 +30,7 @@ In this section, we'll examine each section of the admin console and explain how
 
 ![example header](http://i.imgur.com/1K2pHg4.png)
 
-The header is pretty simple; it shows how long ago the bot was added to the server and gives you an option to remove the bot from the server.
+The header is pretty simple; it shows how long ago the bot was added to the server and gives you an option to remove the bot from the server. You can also click on the bot's name to change its nickname on the server, if it has permission to do so.
 
 The upper-right buttons allow you to change the page theme, get help with the admin console (this page), or logout.
 
@@ -172,7 +173,7 @@ Users who are blocked globally cannot use the bot *anywhere*. That means all ser
 
 ![files section](http://i.imgur.com/b9XfwOt.png)
 
-This section gives you links to download all the files in the data folder, in case you need it. 
+This section gives you links to download all the files in the data folder, in case you need it. There's also an option to clear the logfile because sometimes it can get annoyingly large.
 
 ### BigMessage™
 
