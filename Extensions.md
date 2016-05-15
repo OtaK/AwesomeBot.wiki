@@ -89,6 +89,7 @@ The [feed-read](https://www.npmjs.com/package/feed-read) module's main method:
      - **messages**: number of messages sent by the user on this server in the past week
      - **lastseen**: UNIX timestamp of when the user was last seen on Discord in an online state
    - _**setNickname**_: function that takes a *nick* and requires AwesomeBot to have the "Manage Nicknames" permission
+   - _**addStrike**_: function that takes a *reason* and adds a [strike](Configuration#strikes) to the user for admins to see
    - _**kick**_: function that kicks the user from the server if the bot has the "Kick Members" permission
    - _**block**_: function that adds the user to the [blocklist for this server](Configuration#Blocked-Members)
  - **roles**:

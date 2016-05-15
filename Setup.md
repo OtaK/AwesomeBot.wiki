@@ -27,6 +27,8 @@ Open `auth.json` in the bot directory and fill in the values for `token` and `cl
 
 Now that we have the bot account ready, we can get all our API keys...
 
+*Just one thing: we know `carbon_key` is listed in `auth.json`. Don't worry about this and don't use it.*
+
 API Keys
 --------
 

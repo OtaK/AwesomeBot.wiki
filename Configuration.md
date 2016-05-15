@@ -73,6 +73,8 @@ This section gives you precise control over every AwesomeBot command. You can en
  
 You'll also notice a "command modifier" dropdown, which allows you to change how AwesomeBot detects commands. You can choose from `@AwesomeBot ping`, `!ping`, `+ping`, and more. *This option is not fully tested and may still have bugs. For a more reliable experience, use the default option.*
 
+Finally, there's the API keys section. Look, we know, rate limits suck - but they're a thing we have to deal with. Of course, AwesomeBot has global API keys for image search, YouTube, and others, but if we exceed the limit, all servers can't use the command anymore. This section allows you to use a custom API key for your server and your server only. This way, you can pay for API access without affecting other servers.
+
 ### RSS Feeds
 
 ![rss feed list](http://i.imgur.com/qPdDcgx.png)
@@ -85,7 +87,7 @@ With the introduction of the `translate` command in v3.3.18, you can now *automa
 
 ### Management
 
-This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below.
+This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below. The second controls the auto-prune option, which will kick members who have not sent a message for an amount of time you select.
 
 #### Member messages
 

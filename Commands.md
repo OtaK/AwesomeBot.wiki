@@ -14,6 +14,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [choose](#choose)        | Randomly chooses from a set of options
 | [convert](#convert)      | Converts between units of measurement and currencies
+| [emoji](#emoji)          | Fetches the large version of an emoji
 | [eval](#eval)            | *Maintainer only:* executes some JS code
 | [games](#games)          | Lists the games being played on this server in descending order
 | [gif](#gif)              | Gets a GIF from Giphy with the given tags
@@ -39,6 +40,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
+| [time](#tag)             | Gets the time in a city or country
 | [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
 | [trivia](#trivia)        | AwesomeTrivia, a fun question-and-answer group quiz game
 | [twitter](#twitter)      | Fetches the Twitter timeline for a given user and shows the last 1-5 tweets
@@ -110,7 +112,12 @@ This command converts between units of measurement and currencies. Here's a list
   * ft3
   * yd3
 
-You can also use standard currency codes, with data provided by [Open Exchange Rates](https://openexchangerates.org/).
+You can also use standard currency codes, with data provided by [Open Exchange Rates](https://openexchangerates.org/), or `F` or `C` for temperature conversions.
+
+### emoji
+**Usage:** `emoji <emoji or name>`
+
+We don't know why you'd ever want to use this, but here it is: provide the name of an emoji or just a plain emoji as the parameter for this command and you'll get a larger version (iOS emojis, sorry).
 
 ### eval
 **Usage:** `eval <code>`
@@ -238,6 +245,11 @@ Fetches information about a given stock symbol from Yahoo! Finance. That's prett
 
 Inspired by the tag command in the 42 bot, this command provides access to a database of custom tags. To set a tag, use, for example, `tag Bob|...the Builder!`. This will make the bot return `...the Builder!` whenever you use `tag Bob`. You can use `tag Bob|.` remove the value for this tag. There are a few built-in tags: `shrug`, `lenny`, some copypastas, and the name of any Twitch emote. Bot admins can delete all tags on the server with `tag clear`. You can view all tags by using the command without any parameters.
 
+### time
+**Usage:** `time <city>`
+
+Members of the Discord community are located all around the world, in different timezones. Use this command to check the time in a certain city or country, or without a parameter to check the UTC time. 
+
 ### translate
 **Usage:** `translate <text> <source lang> to <target lang>`
 
@@ -334,7 +346,7 @@ Sometimes you know you're going to be away from keyboard (AFK) for some time and
 
 This command's sole purpose is to give you a link to the bot's web interface (the maintainer must have set this up). If you're the bot maintainer, use `config` without any parameters to access the [maintainer console](Configuration#maintainer-console). If you want to configure a single server, provide the exact server name as the parameter to access the [admin console](Configuration#admin-console).
 
-Login is done using a token that is present in the URL that you will receive. You can either click the link or enter the token in the box on the status page. The timeout for each online console session is 3 minutes, so you must either logout or wait that time to use the command again.
+Login is done using a token that is present in the URL that you will receive. You can either click the link or enter the token in the box on the status page. The timeout for each online console session is 5 minutes, so you must either logout or wait that time to use the command again.
 
 ### mentions
 **Usage:** `mentions <server name>`

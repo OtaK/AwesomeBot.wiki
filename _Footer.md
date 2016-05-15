@@ -1,1 +1,1 @@
-Last updated for **AwesomeBot v3.3.18p5** — http://git.io/vaa2F
+Last updated for **AwesomeBot v3.3.20p5** — http://git.io/vaa2F
