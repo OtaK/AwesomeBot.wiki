@@ -1,4 +1,6 @@
-AwesomeBot comes with a [status page](http://awesomebot-botmakersinc.rhcloud.com/) that lets you see its log and server info. If you've provided a [hosting URL](Setup#hosting) (which you should), your bot will have it too. Let's go through the parts of the page and explain what each one does/shows.
+AwesomeBot comes with a [bot status](http://awesomebot-botmakersinc.rhcloud.com/) that lets you see its log and server info. If you've provided a [hosting URL](Setup#hosting) (which you should), your bot will have it too. Let's go through the parts of the page and explain what each one does/shows.
+
+Unfortunately, the bot goes down sometimes. To check for outages, visit the [status page](http://status.awesomebot.xyz/) for all AwesomeBot-related services.
 
 Header
 ------
