@@ -1,4 +1,4 @@
-This wiki page will guide you through setting up your own instance of AwesomeBot, from start to finish!
+This wiki page will guide you through setting up *your own instance* of AwesomeBot, from start to finish!
 
 But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but I've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands. If so, this guide is for you.
 
