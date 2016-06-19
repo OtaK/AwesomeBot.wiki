@@ -67,7 +67,7 @@ Once you're done with that, head over to the MDN Marketplace and subscribe to th
 The First Run
 -------------
 
-Now that `auth.json` is complete, there's just one more thing you need to setup. Find your personal Discord user ID by joining [our private server](https://discord.gg/0pRFCTcG2aIY53Jk) and using `!profile`. Paste this into the `maintainer` section in `data/config.json`.
+Now that `auth.json` is complete, there's just one more thing you need to setup. Find your personal Discord user ID by joining [our private server](https://discord.gg/0pRFCTcG2aJl6QVw) and using `!profile`. Paste this into the `maintainer` section in `data/config.json`.
 
 Finally, you can start the bot by running `node start.js` in the bot directory!
 
