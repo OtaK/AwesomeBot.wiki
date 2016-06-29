@@ -42,3 +42,4 @@ This wiki provides all the info you need about AwesomeBot, including extended he
 2. [[Commands]]
 3. [[Configuration]]
 4. [[Extensions]]
+5. [[Info Page]]
