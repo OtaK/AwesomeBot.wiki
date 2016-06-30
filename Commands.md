@@ -36,7 +36,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [image](#image)          | Searches Google Images with the given query and returns the first or a random result
 | [imdb](#imdb)            | Provides movie and TV show data
 | [imgur](#imgur)          | Uploads an image to Imgur
-| [info(#info)             | Lists basic stats about this server
+| [info] (#info)           | Lists basic stats about this server
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [joke](#joke)            | Tells a random joke!
 | [kick](#kick)            | Removes a member from the server
@@ -65,7 +65,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
-| [strikes]                | Shows strikes for a user
+| [strikes] (#strikes)     | Shows strikes for a user
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
 | [time](#tag)             | Gets the time in a city or country
 | [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
