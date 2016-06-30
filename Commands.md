@@ -28,7 +28,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [e621](#e621)            | Searches by tag on e621.net
 | [emoji](#emoji)          | Fetches the large version of an emoji
 | [eval](#eval)            | *Maintainer only:* executes some JS code
-| fortune](#fortune)       | Tells your fortune (not really)
+| [fortune](#fortune)      | Tells your fortune (not really)
 | [games](#games)          | Lists the games being played on this server in descending order
 | [gif](#gif)              | Gets a GIF from Giphy with the given tags
 | [giveaway](#giveaway)    | Easy way to randomly give away a secret of some sort
