@@ -9,36 +9,63 @@ Each of the following are available for use in a public chat. Tag the bot and us
 
 | Command | Description
 |:-------:| -----------
+| [8ball](#8ball)          | Predicts the answer to a question
 | [about](#about)          | Tells you all about the bot and where to get more info
+| [alert](#alert)          | Allows members to message the admins
+| [anime](#anime)          | Searches anime shows using Hummingbird
 | [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
+| [avatar](#avatar)        | Posts a user's profile picture
+| [ban](#ban)              | Removes a member from the server and prevents them from coming back
+| [calc](#calc)            | Quickly evaluate a mathematical expression
+| [cat] (#cat)             | Random picture of a cat!
+| [catfact](#catfact)      | Random fact about cats
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [choose](#choose)        | Randomly chooses from a set of options
 | [convert](#convert)      | Converts between units of measurement and currencies
+| [cool](#cool)            | Sets a command cooldown for the channel
+| [countdown](#countdown)  | Set a timer for an event
+| [ddg](#ddg)              | DuckDuckGo Instant Answers
+| [e621](#e621)            | Searches by tag on e621.net
 | [emoji](#emoji)          | Fetches the large version of an emoji
 | [eval](#eval)            | *Maintainer only:* executes some JS code
+| fortune](#fortune)       | Tells your fortune (not really)
 | [games](#games)          | Lists the games being played on this server in descending order
 | [gif](#gif)              | Gets a GIF from Giphy with the given tags
+| [giveaway](#giveaway)    | Easy way to randomly give away a secret of some sort
 | [help](#help)            | Shows the complete list of bot commands and features specific to this server or help for a single command
 | [image](#image)          | Searches Google Images with the given query and returns the first or a random result
+| [imdb](#imdb)            | Provides movie and TV show data
+| [imgur](#imgur)          | Uploads an image to Imgur
+| [info(#info)             | Lists basic stats about this server
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [joke](#joke)            | Tells a random joke!
+| [kick](#kick)            | Removes a member from the server
 | [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
+| [list](#list)            | In-chat to-do list
+| [manga](#manga)          | Searches manga data
 | [me](#me)                | This commands emulates the `/me` command in other bots
 | [meme](#meme)            | Generates a dank new meme
 | [messages](#messages)    | Shows the number of messages a user has sent in the past week
+| [nuke](#nuke)            | Deletes messages in a channel, all or from a user
+| [numfact](#numfact)      | Random fact about a number
 | [ping](#ping)            | A useful command to tell if the bot is alive
 | [points](#points)        | A quick way to get the number of points for a user
+| [pokedex](#pokedex)      | Searches Pokemon database by Pokedex number
 | [profile](#profile)      | An all-in-one command to view or set information about users
 | [quiet](#quiet)          | Turns off the bot in the channel
 | [reddit](#reddit)        | Gets the top 1-5 HOT posts from a given sub on Reddit
 | [remindme](#remindme)    | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
+| [room](#room)            | Allows anyone to create a temporary channel with a few other members
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
+| [rule34](#rule34)        | Searches by tag on rule34.xxx
+| [safebooru](#safebooru)  | Searches by tag on safebooru.org
 | [say](#say)              | Says something in the chat
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
 | [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
+| [strikes]                | Shows strikes for a user
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
 | [time](#tag)             | Gets the time in a city or country
 | [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
@@ -49,10 +76,11 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [weather](#weather)      | Gets the current weather and forecast for the given location from MSN Weather
 | [wiki](#wiki)            | Shows the first three paragraphs of the Wikipedia article matching the given search query
 | [wolfram](#wolfram)      | Displays an entire Wolfram\|Alpha knowledge page about a given topic or person
+| [xkcd](#xkcd)            | Fetches today's XKCD comic or by ID
 | [year](#year)            | Displays the exact amount of time until next year!
 | [youtube](#youtube)      | Gets a YouTube link with the given query, including channels, videos, and playlists
 
-Anything else will be passed to the active chatterbot, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
+Anything else will be passed to the active chatterbot [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
 
 ### about
 The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
