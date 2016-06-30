@@ -5,7 +5,7 @@ Public commands are available in any channel/server where the bot is connected. 
 
 General Commands
 ----------------
-Each of the following are available for use in a public chat. Tag the bot and use on of these commands.
+Each of the following are available for use in a public chat. Tag the bot and use one of these commands.
 
 | Command | Description
 |:-------:| -----------
