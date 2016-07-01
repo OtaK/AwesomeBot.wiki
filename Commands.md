@@ -25,7 +25,6 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [cool](#cool)            | Sets a command cooldown for the channel
 | [countdown](#countdown)  | Set a timer for an event
 | [ddg](#ddg)              | DuckDuckGo Instant Answers
-| [e621](#e621)            | Searches by tag on e621.net
 | [emoji](#emoji)          | Fetches the large version of an emoji
 | [eval](#eval)            | *Maintainer only:* executes some JS code
 | [fortune](#fortune)      | Tells your fortune (not really)
@@ -58,8 +57,6 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
 | [room](#room)            | Allows anyone to create a temporary channel with a few other members
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
-| [rule34](#rule34)        | Searches by tag on rule34.xxx
-| [safebooru](#safebooru)  | Searches by tag on safebooru.org
 | [say](#say)              | Says something in the chat
 | [search](#search)        | Searches Google for a given query; returns the top 1-5 hits
 | [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
@@ -344,6 +341,17 @@ The *precise* time until next year!
 **Usage:** `youtube <search term(s)>`
 
 This command searches YouTube for the provided keyword(s) and return the first result, which could be a video, playlist, or channel. Discord will allow you to play videos inline.
+
+NSFW Commands
+----------------
+Each of the following NSFW commands are available for use in a public chat. Tag the bot and use one of these commands.
+| Command | Description
+|:-------:| -----------
+| [e621](#e621)            | Searches by tag on e621.net
+| [rule34](#rule34)        | Searches by tag on rule34.xxx
+| [safebooru](#safebooru)  | Searches by tag on safebooru.org
+
+
 
 PM commands
 -----------
