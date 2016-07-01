@@ -77,7 +77,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [year](#year)            | Displays the exact amount of time until next year!
 | [youtube](#youtube)      | Gets a YouTube link with the given query, including channels, videos, and playlists
 
-Anything else will be passed to the active chatterbot [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku).
+Anything else will be passed to the active chatterbot [Program O](http://www.program-o.com/).
 
 ### about
 The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
@@ -90,11 +90,6 @@ The about command tells you about the bot and where to find additional informati
 Have you ever wanted to quickly link a cool app for someone? This command lets you do just that. It doesn't even require tagging the bot; regardless of platform, you can easily search for app listings and pull up their ratings and prices. For the Google Play store, use `linkme`; for the Apple App Store, use `appstore`. The syntax is the same for both commands, but we will use linkme for examples here.
 
 To fetch an app link, send a message with `linkme <app name>` and the bot will send a listing with the name, developer, rating, price, and URL. You can fetch multiple apps by using `linkme app1, app2, app3`. Some apps are restricted by region, but AwesomeBot searches the US store by default.
-
-### chatterbot
-**Usage:** `chatterbot [switch]`
-
-Without any options, this commands shows the active chatterbot in this server, either [Cleverbot](https://en.wikipedia.org/wiki/Cleverbot) or [Mitsuku](https://en.wikipedia.org/wiki/Mitsuku). If you are a bot admin, you can use the `switch` option to toggle between them.
 
 ### choose
 **Usage:** `choose option1|option2|...`
