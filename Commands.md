@@ -345,12 +345,12 @@ This command searches YouTube for the provided keyword(s) and return the first r
 NSFW Commands
 ----------------
 Each of the following NSFW commands are available for use in a public chat. Tag the bot and use one of these commands.
+
 | Command | Description
 |:-------:| -----------
 | [e621](#e621)            | Searches by tag on e621.net
 | [rule34](#rule34)        | Searches by tag on rule34.xxx
 | [safebooru](#safebooru)  | Searches by tag on safebooru.org
-
 
 
 PM commands
