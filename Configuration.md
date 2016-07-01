@@ -28,7 +28,7 @@ In this section, we'll examine each section of the admin console and explain how
 
 ### Header
 
-![example header](http://i.imgur.com/1K2pHg4.png)
+![example header](http://i.imgur.com/cua6JzQ.png)
 
 The header is pretty simple; it shows how long ago the bot was added to the server and gives you an option to remove the bot from the server. You can also click on the bot's name to change its nickname on the server, if it has permission to do so.
 
@@ -48,6 +48,12 @@ Users who are on the blocked list cannot interact with AwesomeBot at all on the 
 
 You can also mute blocked members in certain channels. Click the blue mute button and select the channels in which you want to prevent the user from sending messages. Note that for this to work, AwesomeBot must have role management permissions on the server.
 
+### Muted
+
+Want to stop users talking temporarily? Users on the mute list cannot talk on the channels you have selected. You can select individual channels or all of them. It simple to use, simply select the user to block and what channels to block on or all channels.
+
+![example mute members](http://i.imgur.com/tvnUxBI.png)
+
 ### Strikes
 
 In the past, server mods have had to either remember which members have violated the rules or keep track with a spreadsheet - but those solutions are cumbersome and often ineffective. AwesomeBot provides a strikes system for admins to easily keep track of who's breaking the rules in a semi-private way. Strikes are automatically added for spam/NSFW violations (if enabled) and are shown in each member's profile. You can add, remove, and view strikes in the admin console web interface:
@@ -59,6 +65,23 @@ The add button allows you create a new strike for a user, and the view button li
 ![strikes for a user](http://i.imgur.com/MgGtFzk.png)
 
 A timestamp is automatically added!
+
+### Stats and Points
+
+Enable these commands to collect stats about members, games and messages. You can also enable text commands to view stats in discord too!
+![stats and points](http://i.imgur.com/LbVntxl.png)
+You can also block these commmands from being used in certain channels too, reducing spam in certain channels.
+![stats channel block](http://i.imgur.com/LbVntxl.png)
+
+### Ranks
+You can now assign special ranks to members based on their messages account. Either use the default rank list or use your own! Roles will show up using the profile command and you can auto-add people to ranks based on their messages role.
+
+![message ranks](http://i.imgur.com/6RUHOdQ.png)
+
+### AwesomePoints
+
+Here you can enable and disable AwesomePoints, a powerful karma system for Discord which allows users to reward each other
+Learn more [here](https://github.com/BitQuote/AwesomeBot/wiki/Commands#points)
 
 ### Command Settings
 
@@ -73,20 +96,31 @@ This section gives you precise control over every AwesomeBot command. You can en
  
 You'll also notice a "command modifier" dropdown, which allows you to change how AwesomeBot detects commands. You can choose from `@AwesomeBot ping`, `!ping`, `+ping`, and more. *This option is not fully tested and may still have bugs. For a more reliable experience, use the default option.*
 
+### API Keys 
+
 Finally, there's the API keys section. Look, we know, rate limits suck - but they're a thing we have to deal with. Of course, AwesomeBot has global API keys for image search, YouTube, and others, but if we exceed the limit, all servers can't use the command anymore. This section allows you to use a custom API key for your server and your server only. This way, you can pay for API access without affecting other servers.
+
+![apikey example](http://i.imgur.com/YbRToSP.png)
 
 ### RSS Feeds
 
-![rss feed list](http://i.imgur.com/qPdDcgx.png)
+![rss feed list](http://i.imgur.com/KEXN9E9.png)
 
-Here you can add custom RSS feeds that can be used in chat to fetch the latest posts without having to use the entire URL. [This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
+Here you can add custom RSS feeds, allowing you to fetch the latest posts without leaving Discord. You can also set the bot to auto post any new posts in your chosen feed. You can also add GitHub, Reddit or Twitter feeds and allow them to auto post.
+[This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
 
 ### Auto-Translate
 
+![auto-translate](http://i.imgur.com/M5dwKMB.png)
 With the introduction of the `translate` command in v3.3.18, you can now *automagically* translate messages from certain users who may have trouble with English. Select a member username and the source language code.
 
-### Management
+### Public Data
+You can now view and join other servers by looking at http://bot.awesomebot.xyz/ You can opt out from your bot logs and server data being public.
 
+![public data](http://i.imgur.com/Tw64EvP.png)
+
+### Management
+![management](
 This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below. The second controls the auto-prune option, which will kick members who have not sent a message for an amount of time you select.
 
 #### Member messages
