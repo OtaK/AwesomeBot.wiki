@@ -6,7 +6,7 @@ Getting Started
 ----------------
 
 1. Make sure you have [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/en/) installed on your computer.
-2. For all the latest features, use `git clone https://github.com/BitQuote/AwesomeBot.git`. If you want a very stable bot, grab the [latest milestone release](https://github.com/BitQuote/AwesomeBot/archive/v3.3.7p1.zip).
+2. For all the latest features, use `git clone https://github.com/BitQuote/AwesomeBot.git`. If you want a very stable bot, grab the [latest milestone release](https://github.com/BitQuote/AwesomeBot/releases/tag/v3.4).
 3. Extract the archive if necessary
 4. Run `npm install` in the bot's directory to fetch the required Node modules
 
