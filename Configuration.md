@@ -68,17 +68,16 @@ A timestamp is automatically added!
 
 ### Stats and Points
 
-Enable these commands to collect stats about members, games and messages. You can also enable text commands to view stats in discord too!
-![stats and points](http://i.imgur.com/LbVntxl.png)
-You can also block these commmands from being used in certain channels too, reducing spam in certain channels.
+Enable these commands to collect stats about members, games and messages. You can also enable text commands to view stats in discord too! You can also block these commands from being used in certain channels too, reducing spam in certain channels.
+
 ![stats channel block](http://i.imgur.com/LbVntxl.png)
 
-### Ranks
+#### Ranks
 You can now assign special ranks to members based on their messages account. Either use the default rank list or use your own! Roles will show up using the profile command and you can auto-add people to ranks based on their messages role.
 
 ![message ranks](http://i.imgur.com/6RUHOdQ.png)
 
-### AwesomePoints
+#### AwesomePoints
 
 Here you can enable and disable AwesomePoints, a powerful karma system for Discord which allows users to reward each other
 Learn more [here](https://github.com/BitQuote/AwesomeBot/wiki/Commands#points)
@@ -93,10 +92,10 @@ This section gives you precise control over every AwesomeBot command. You can en
  - **Lite** is the slimmest preset, enabling only media commands, reddit, the trivia game, and NSFW filter
  - **Sense** keeps the useful commands and disables the bloat
  - **Default** resets all configs for the server, so be careful when using it
- 
-You'll also notice a "command modifier" dropdown, which allows you to change how AwesomeBot detects commands. You can choose from `@AwesomeBot ping`, `!ping`, `+ping`, and more. *This option is not fully tested and may still have bugs. For a more reliable experience, use the default option.*
 
-### API Keys 
+You'll also notice a "command modifier" dropdown, which allows you to change how AwesomeBot detects commands. You can choose from `@AwesomeBot ping`, `!ping`, `+ping`, and more.
+
+### API Keys
 
 Finally, there's the API keys section. Look, we know, rate limits suck - but they're a thing we have to deal with. Of course, AwesomeBot has global API keys for image search, YouTube, and others, but if we exceed the limit, all servers can't use the command anymore. This section allows you to use a custom API key for your server and your server only. This way, you can pay for API access without affecting other servers.
 
@@ -106,12 +105,14 @@ Finally, there's the API keys section. Look, we know, rate limits suck - but the
 
 ![rss feed list](http://i.imgur.com/KEXN9E9.png)
 
-Here you can add custom RSS feeds, allowing you to fetch the latest posts without leaving Discord. You can also set the bot to auto post any new posts in your chosen feed. You can also add GitHub, Reddit or Twitter feeds and allow them to auto post.
-[This](https://www.repeatserver.com/RSSFeedList.aspx) is a great place to find RSS feeds.  
+Here you can add custom RSS feeds, allowing you to fetch the latest posts without leaving Discord. You can also set the bot to auto post any new posts in your chosen feed. You can also add GitHub, Reddit or Twitter feeds and allow them to auto post as well.
+
+This is a great place to find RSS feeds: https://www.repeatserver.com/RSSFeedList.aspx
 
 ### Auto-Translate
 
 ![auto-translate](http://i.imgur.com/M5dwKMB.png)
+
 With the introduction of the `translate` command in v3.3.18, you can now *automagically* translate messages from certain users who may have trouble with English. Select a member username and the source language code.
 
 ### Public Data
@@ -120,18 +121,20 @@ You can now view and join other servers by looking at http://bot.awesomebot.xyz/
 ![public data](http://i.imgur.com/Tw64EvP.png)
 
 ### Management
-![management](
+
 This is where you can control AwesomeBot's moderation features on the server. The first checkbox is a global toggle for many of the options listed below. The second controls the auto-prune option, which will kick members who have not sent a message for an amount of time you select.
 
 #### Member messages
 
-AwesomeBot can display customized messages when a user has joined, left, been banned, unbanned, changed their username, or even if they have gone offline/come online. You can add and remove greetings as you wish; `++` will be replaced with the username. The dropdown selects the channel that the message will be shown in.
+AwesomeBot can display customized messages when a user has joined, left, been banned, unbanned, changed their username, started a Twitch stream, edited/deleted a message, and even if they have gone offline/come online. You can add and remove greetings as you wish; `++` will be replaced with the username. The dropdown selects the channel that the message will be shown in.
 
 ![example new member messages](http://i.imgur.com/TBduc2T.png)
 
 You can also set a role automatically given to new members, or a custom greeting that will be shown to new members *via PM* by filling in the large text box.
 
 ![example newgreeting](http://i.imgur.com/d1o8cOM.png)
+
+Similar options are available for messages when members leave.
 
 #### Spam/NSFW Filter
 
@@ -151,7 +154,7 @@ Right below the NSFW filter options you'll see a giant textbox. The words in ent
 
 ![clean and archive](http://i.imgur.com/ItL7dJ2.png)
 
-**Archive** provides a JSON file of all of the last *n* messages in a channel. **Clean** allows you to clear the last *n* messages from the bot in a channel. **Purge** clears the last *n* messages from all users in a channel.
+**Archive** provides a JSON file of all of the last *n* messages in a channel. **Clean** allows you to clear the last *n* messages from the bot in a channel. **Purge** clears the last *n* messages from all users in a channel. This functionality is also available in-chat with the [`nuke`](Commands#nuke) and [`archive`](Commands#archive) commands.
 
 #### Custom Colors and Roles
 
@@ -198,7 +201,7 @@ The header for the maintainer console contains perhaps the most useful options:
  - Click on the bot game to change it
  - Change the bot status with the dropdown
  - Click on the bot's avatar to change it
- 
+
 You can also use the top-right buttons to change the page theme, get help (this wiki page), or logout.
 
 ### Servers
@@ -220,3 +223,5 @@ This section gives you links to download all the files in the data folder, in ca
 ![bigmessage input](http://i.imgur.com/uXUDGCp.png)
 
 With BigMessage™, you can easily send a message to all servers. This is great for announcements or status updates!
+
+This section also includes an option to have *all* PMs sent to the bot forwarded to you. Use it only for debugging - it gets *really* spammy.
