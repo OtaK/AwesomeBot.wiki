@@ -1,6 +1,6 @@
 This wiki page will guide you through setting up *your own instance* of AwesomeBot, from start to finish!
 
-But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but I've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands. If so, this guide is for you.
+But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but we've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands. To prevent too many users from self-hosting and to keep track of self-hosted AwesomeBots, we require everyone to [apply for a self-host token](http://self-host.awesomebot.xyz/). If you have sufficient experience and need to modify the bot beyond writing an extension, you'll most likely receive a key via email within 48-72 hours. If you modify the `postData` code in the bot in anyway, it will be considered a license violation. You will not receive any support on our [Discord server](http://discord.awesomebot.xyz/) and there will be potential for legal action against you. We know that won't apply to most of you, though!
 
 Getting Started
 ----------------
@@ -24,6 +24,8 @@ The bot name can be anything you wish, other than "AwesomeBot" or anything simil
 ![bot info page](http://i.imgur.com/d3IBy9p.png)
 
 Open `auth.json` in the bot directory and fill in the values for `token` and `client_id` with the credentials for your Discord bot application. Make sure to include the existing quotation marks. You can include the URL for the bot's avatar if you want, but this can be changed at any time via the [maintainer console](Configuration#maintainer-console).
+
+Also, make sure to enter the AwesomeBot self-host token you received via email in the `awesome_token` field. Without it, your bot won't start up!
 
 Now that we have the bot account ready, we can get all our API keys...
 
@@ -50,6 +52,10 @@ Paste the search engine ID into `auth.json`.
 
 Giphy is the provider of ~~memes~~ GIFs in AwesomeBot. Click [here](http://api.giphy.com/submit) and sign up for an API key. Use the same application name as your Discord bot app and select "search API"; you'll receive the key within minutes. Paste it into `auth.json`.
 
+### `imgur_client_id`
+
+For the `imgur` command to work, you'll need to [register an OAuth application](https://api.imgur.com/oauth2/addclient). Select "anonymous usage without user authentication" and paste the client ID you receive into `auth.json`.
+
 ### `wolfram_app_id`
 
 Wolfram|Alpha is a powerful resource and one of the most informative commands in AwesomeBot. First, sign up for a [Wolfram Developer Account](https://developer.wolframalpha.com/portal/apisignup.html). This requires some personal information, but it is *never* exposed to users of your bot. Once you're logged in, click "get an AppID" and use the same application name as your Discord bot app. Paste the ID into `auth.json`.
@@ -69,7 +75,7 @@ The First Run
 
 Now that `auth.json` is complete, there's just one more thing you need to setup. Find your personal Discord user ID by joining [our private server](https://discord.gg/0pRFCTcG2aJl6QVw) and using `!profile`. Paste this into the `maintainer` section in `data/config.json`.
 
-Finally, you can start the bot by running `node start.js` in the bot directory!
+Finally, you can start the bot by running `node bot.js` in the bot directory!
 
 Joining A Server
 ----------------
