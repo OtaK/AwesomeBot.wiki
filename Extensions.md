@@ -49,7 +49,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - **avatar**: the URL of the user's avatar (may be undefined)
  - **status**: user's current status (`online`, `idle`, or `offline`)
  - **game**: game the user is currently playing on Discord
- - **roles**: the full list of [Roles](#Role) on the server, stored as an object in which the keys are role IDs
+ - **roles**: the full list of [Roles](#role) on the server, stored as an object in which the keys are role IDs
  - **profileData**: the user's global AwesomeBot data
    - **points**: user's [AwesomePoints](Commands#points) as an integer
    - **afk**: reason the user is AFK (may be undefined)
@@ -86,11 +86,11 @@ Extensions have about 10 seconds to run and are responsible for sending messages
 - **name**: full name of this server
 - **id**: the Discord ID of the server
 - **icon**: the URL of the server's icon (may be undefined)
-- **channels**: array of [Channels](#Channel) on the server, sorted by position in sidebar
-- **owner**: [User](#User) who owns the server
-- **members**: the full list of server [Users](#User), stored as an object in which the keys are user IDs
+- **channels**: array of [Channels](#channel) on the server, sorted by position in sidebar
+- **owner**: [User](#user) who owns the server
+- **members**: the full list of server [Users](#user), stored as an object in which the keys are user IDs
 - **roles**:
-   - **list**: the full list of [Roles](#Role) on the server, stored as an object in which the keys are role IDs
+   - **list**: the full list of [Roles](#role) on the server, stored as an object in which the keys are role IDs
    - _**create**_: function that creates a new role and takes *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#createrole-server-data-callback)
 - **configs**:
    - **admins**: list of [bot admins](Configuration#bot-admins) on the server, stored as an object in which the keys are user IDs
@@ -136,7 +136,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
 
 #### `store`
 
-This is how extensions save data between runs. The `store` variable is a JSON object in which you can store number, string, and array values corresponding to keys. Modifying this variable does not actually save changes; use [`writeStore`](#writeStore) for that.
+This is how extensions save data between runs. The `store` variable is a JSON object in which you can store number, string, and array values corresponding to keys. Modifying this variable does not actually save changes; use [`writeStore`](#writestore) for that.
 
 #### _`writeStore`_
 
@@ -183,7 +183,7 @@ The [feed-read](https://www.npmjs.com/package/feed-read) module's main method:
 
 #### `bot`
 
- - **user**: the bot [user](#User)
+ - **user**: the bot [user](#user)
  - _**sendUser**_: function that takes a *usrid* and *message*, and sends to the user via PM if they are on this server
 
 #### `message`
@@ -191,8 +191,8 @@ The [feed-read](https://www.npmjs.com/package/feed-read) module's main method:
 
  - **content**: full content of the message, including tag syntax
  - **cleancontent**: content of message with tags replaced by usernames
- - **mentions**: array of [Users](#User) mentioned in the message
- - **author**: [User](#User) who sent the message
+ - **mentions**: array of [Users](#user) mentioned in the message
+ - **author**: [User](#user) who sent the message
  - **attachments**: array of the message's attachments where each element is an object with the following properties
    - **url**: URL of the attachment from Discord's CDN
    - **size**: number indicating the file size of the attachment in bytes
@@ -202,11 +202,11 @@ The [feed-read](https://www.npmjs.com/package/feed-read) module's main method:
 
 #### `svr`
 
-The [Server](#Server) in which the extension is running.
+The [Server](#server) in which the extension is running.
 
 #### `ch`
 
-The [Channel](#Channel) in which the extension is running.
+The [Channel](#channel) in which the extension is running.
 
 #### `selected`
 *Only included for keyword extensions*
