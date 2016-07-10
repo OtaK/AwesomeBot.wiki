@@ -1,1 +1,1 @@
-Last updated for **AwesomeBot v3.3.20p5** — http://awesomebot.xyz/
+Last updated for **AwesomeBot v3.4** (sorta) — http://awesomebot.xyz/
