@@ -1,7 +1,7 @@
 Listed on this page are the various commands that AwesomeBot contains, along with short descriptions of what those commands do. Click on a command name for detailed information on that command.
 
 ### How to Use Commands
-Public commands are available in any channel/server where the bot is connected. The bot will respond when the message begins with his mention, for example: `@AwesomeBot <command> <option1> <option2>`. *This can be changed per-server, however. You can always use `@AwesomeBot help` to get the syntax for a specific server.* For PM commands, simply start the message with the command name.
+Public commands are available in any channel/server where the bot is connected. The bot will respond when the message begins with his mention, for example: `@AwesomeBot <command> <option1> <option2>`. This can be changed per-server, however. You can always use `@AwesomeBot help` to get the syntax for a specific server. For PM commands, simply start the message with the command name.
 
 General Commands
 ----------------
@@ -14,10 +14,11 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [alert](#alert)          | Allows members to message the admins
 | [anime](#anime)          | Searches anime shows using Hummingbird
 | [appstore](#appstore-and-linkme) | Searches the Apple App Store for one or more apps
+| [archive](#archive)      | Produces a JSON file of the last *n* messages in the channel
 | [avatar](#avatar)        | Posts a user's profile picture
 | [ban](#ban)              | Removes a member from the server and prevents them from coming back
 | [calc](#calc)            | Quickly evaluate a mathematical expression
-| [cat] (#cat)             | Random picture of a cat!
+| [cat](#cat)             | Random picture of a cat!
 | [catfact](#catfact)      | Random fact about cats
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [choose](#choose)        | Randomly chooses from a set of options
@@ -35,7 +36,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [image](#image)          | Searches Google Images with the given query and returns the first or a random result
 | [imdb](#imdb)            | Provides movie and TV show data
 | [imgur](#imgur)          | Uploads an image to Imgur
-| [info] (#info)           | Lists basic stats about this server
+| [info](#info)           | Lists basic stats about this server
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [joke](#joke)            | Tells a random joke!
 | [kick](#kick)            | Removes a member from the server
@@ -62,7 +63,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
-| [strikes] (#strikes)     | Shows strikes for a user
+| [strikes](#strikes)     | Shows strikes for a user
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
 | [time](#tag)             | Gets the time in a city or country
 | [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
@@ -193,7 +194,7 @@ The simplest command of them all! Ping gives you basic runtime stats for the bot
 
 The points command provides a minimal way to check how many points a user has or get a list of all the members with positive points on the server. `points me` gets your points, `points <username>`, and just `points` lists users' points on the server in descending order.
 
-We'll also take this opportunity to describe the AwesomePoints karma system. This is one of AwesomeBot's exclusive features, and it's integrated throughout the bot. It works much like karma on Reddit, but can be disabled per-server and there's no downvoting. Use `@user +1`, `@user ^`, `@user up`, `^` (for the previous message) to upvote a user. This will give them 1 point without taking any away from you. `@user gild`, on the other hand, will give the user 10 points from your points. On servers with spam/NSFW filter enabled, you'll *lose* 50-100 points for violations. If the server has stats enabled, you'll get points proportional to your activity level if you are one of the 5 most active on the server at the end of the week. 
+We'll also take this opportunity to describe the AwesomePoints karma system. This is one of AwesomeBot's exclusive features, and it's integrated throughout the bot. It works much like karma on Reddit, but can be disabled per-server and there's no downvoting. Use `@user +1`, `@user ^`, `@user up`, `^` (for the previous message) to upvote a user. This will give them 1 point without taking any away from you. `@user gild`, on the other hand, will give the user 10 points from your points. On servers with spam/NSFW filter enabled, you'll *lose* 50-100 points for violations. If the server has stats enabled, you'll get points proportional to your activity level if you are one of the 5 most active on the server at the end of the week.
 
 Another way to get points is by winning the PointsBall lottery. Use `points lottery` to buy a ticket, which costs 500 points. You can buy as many tickets as you wish, only limited by the number of points you have. You can use `points lottery end` to choose the lottery winner immediately or wait an hour. There are some restrictions on this, though. There must be at least one other person who bought a lottery ticket and the winner cannot be a blocked user, so try not to spam when buying tickets. PointsBall winnings increase with time, starting at 20 and going up to 1 million before the count resets. There's no way to tell how much you win until the winner is chosen, which adds to the fun!
 
@@ -268,7 +269,7 @@ Inspired by the tag command in the 42 bot, this command provides access to a dat
 ### time
 **Usage:** `time <city>`
 
-Members of the Discord community are located all around the world, in different timezones. Use this command to check the time in a certain city or country, or without a parameter to check the UTC time. 
+Members of the Discord community are located all around the world, in different timezones. Use this command to check the time in a certain city or country, or without a parameter to check the UTC time.
 
 ### translate
 **Usage:** `translate <text> <source lang> to <target lang>`
@@ -410,7 +411,7 @@ The profile PM command is how you add information to your [user profile](#profil
 ### reminders
 **Usage:** `reminders [<reminder note to cancel>]
 
-Without any parameters, this command shows a list of pending reminders you've set along with how much time is remaining on them. If you provide the name of a reminder as the parameter, the bot will cancel it. 
+Without any parameters, this command shows a list of pending reminders you've set along with how much time is remaining on them. If you provide the name of a reminder as the parameter, the bot will cancel it.
 
 ### say (PM)
 **Usage:** `say <server name> <channel name> <what to say>`
