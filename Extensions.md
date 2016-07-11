@@ -91,7 +91,8 @@ Extensions have about 10 seconds to run and are responsible for sending messages
 - **members**: the full list of server [Users](#user), stored as an object in which the keys are user IDs
 - **roles**:
    - **list**: the full list of [Roles](#role) on the server, stored as an object in which the keys are role IDs
-   - _**create**_: function that creates a new role and takes *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#createrole-server-data-callback)
+   - _**create**_: function that takes *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#createrole-server-data-callback) and creates a new role on the server
+   - _**getByName**_: function that takes a *name* and returns a matching [Role](#role) (may be undefined)
 - **configs**:
    - **admins**: list of [bot admins](Configuration#bot-admins) on the server, stored as an object in which the keys are user IDs
    - **blocked**: list of [blocked members](Configuration#blocked-members) on the server, stored as an object in which the keys are user IDs
@@ -127,7 +128,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - **name**: the name of the role
  - **position**: number indicating the position of the role on the list
  - **color**: hex color of the role, including the `#`
- - _**add***_: function that takes a *usrid* and adds a member to the role
+ - _**add**_: function that takes a *usrid* and adds a member to the role
  - _**remove**_: function that takes a *usrid* and removes a member from the role
  - _**update**_: function that modifies the role and takes *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#updaterole-role-data-callback)
  - _**delete**_: function that deletes the role and disassociates all members
