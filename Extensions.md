@@ -49,7 +49,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - **avatar**: the URL of the user's avatar (may be undefined)
  - **status**: user's current status (`online`, `idle`, or `offline`)
  - **game**: game the user is currently playing on Discord
- - **roles**: the full list of [Roles](#role) on the server, stored as an object in which the keys are role IDs
+ - **roles**: the full list of [Roles](#role) the user has on the server, stored as an object in which the keys are role IDs
  - **profileData**: the user's global AwesomeBot data
    - **points**: user's [AwesomePoints](Commands#points) as an integer
    - **afk**: reason the user is AFK (may be undefined)
@@ -62,12 +62,6 @@ Extensions have about 10 seconds to run and are responsible for sending messages
    - **seen**: timestamp of when the user was last seen on Discord in an online state
    - **active**: timestamp of when the user was last active on the server
    - **rank**: the user's current [rank](Configuration#ranks) on the server
-   - **mentions**:
-     - **pm**: boolean for whether user has elected to be sent a PM when they are mentioned on the server
-     - **stream**: array of the user's mentions on the server in the past two weeks where each element is an object with the following properties
-       - **timestamp**: timestamp of when the message was sent
-       - **message**: human-readable message content
-       - **author**: message author's global username
    - **strikes**: array of the user's [strikes](Configuration#strikes) on the server where each element is an array with the following elements
      - **0**: Discord ID of the admin that added the strike
      - **1**: reason for the strike
