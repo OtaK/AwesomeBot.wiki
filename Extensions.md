@@ -17,7 +17,6 @@ The AwesomeBot extension builder was introduced in v3.4, allowing you to easily 
 
 **Keyword extensions** are activated when one of the specified keywords is used in a public message on the server. You must specify a list of comma-separated keywords without duplicates or blank entries.
 
-
 **Timer extensions** are run periodically in certain channels. They're useful for automatically running moderation tasks. Specify an interval in seconds.
 
 ### Code Editor
@@ -33,7 +32,7 @@ Once you click run again, the output button in the lower-left will either turn g
 Javascript API
 -------------
 
-Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only a few methods and variables...
+Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only a few methods and variables, which can be accessed with `AwesomeBot` (e.g. `AwesomeBot.bot.username`).
 
 ### Objects
 
