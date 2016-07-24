@@ -32,7 +32,7 @@ Once you click run again, the output button in the lower-left will either turn g
 Javascript API
 -------------
 
-Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only a few methods and variables, which can be accessed with `AwesomeBot` (e.g. `AwesomeBot.bot.username`).
+Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only a few methods and variables...
 
 ### Objects
 
@@ -119,6 +119,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
 #### Role
 
  - **name**: the name of the role
+ - **id**: Discord ID of the role
  - **position**: number indicating the position of the role on the list
  - **color**: hex color of the role, including the `#`
  - _**add**_: function that takes a *usrid* and adds a member to the role
@@ -135,6 +136,10 @@ This is how extensions save data between runs. The `store` variable is a JSON ob
 #### _`writeStore`_
 
 Use this method to actually save changes to `store`. It accepts a *key* and a *value*, which are written to the bot's config file.
+
+#### _`deleteStore`_
+
+Deletes a *key* from `store`. Returns the updated `store`.
 
 #### `unirest`
 
