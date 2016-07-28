@@ -85,12 +85,22 @@ The about command tells you about the bot and where to find additional informati
 
 ![about message](http://i.imgur.com/nTisO1Y.png)
 
+### anime
+**Usage:** `anime <search query>`followed by the number of your desired selection
+
+This command allows you to quickly look up information on a certain anime from [Hummingbird](https://hummingbird.me/).
+
 ### appstore and linkme
 **Usage:** `appstore app1[,app2,...]` or `linkme app1[,app2,...]`
 
 Have you ever wanted to quickly link a cool app for someone? This command lets you do just that. It doesn't even require tagging the bot; regardless of platform, you can easily search for app listings and pull up their ratings and prices. For the Google Play store, use `linkme`; for the Apple App Store, use `appstore`. The syntax is the same for both commands, but we will use linkme for examples here.
 
 To fetch an app link, send a message with `linkme <app name>` and the bot will send a listing with the name, developer, rating, price, and URL. You can fetch multiple apps by using `linkme app1, app2, app3`. Some apps are restricted by region, but AwesomeBot searches the US store by default.
+
+### avatar
+**Usage:** `avatar <username>`
+
+Wanted to see someone's avatar, but didn't want the spam that comes with `profile`? Well this one's for you. Simply say `avatar` followed by the username of the person whose avatar you want to see. It's that's easy.
 
 ### choose
 **Usage:** `choose option1|option2|...`
@@ -166,6 +176,11 @@ With the new Discord official API, bots cannot accept normal invites to servers.
 
 ### joke
 This one is dead simple. Use the command and it will tell you a joke!
+
+### manga
+**Usage:** `manga <search query>`followed by the number of your desired selection
+
+This command allows you to quickly look up information on a certain manga from [Manga Eden](http://www.mangaeden.com/eng/).
 
 ### me
 **Usage:** `me <what you're doing>`
