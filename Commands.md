@@ -80,6 +80,11 @@ Each of the following are available for use in a public chat. Tag the bot and us
 
 Anything else will be passed to the active chatterbot [Program O](http://www.program-o.com/).
 
+### 8ball
+**Usage:** `8ball` followed by a question
+
+The 8-Ball was a toy that would give you a preset answer after you asked it a question and shook the toy. This command emulates that toy. Giving you one  answer out of the selection of preset responses, use it to predict your future or make potentially life-changing decisions. The 8-Ball is never wrong. 
+
 ### about
 The about command tells you about the bot and where to find additional information. It does not take any parameters or options. In the official AwesomeBot, it returns the following:
 
@@ -101,6 +106,21 @@ To fetch an app link, send a message with `linkme <app name>` and the bot will s
 **Usage:** `avatar <username>`
 
 Wanted to see someone's avatar, but didn't want the spam that comes with `profile`? Well this one's for you. Simply say `avatar` followed by the username of the person whose avatar you want to see. It's that's easy.
+
+### ban
+**Usage:** `ban <username>`
+
+Pretty straightforward this one, bans the username specified in the command. 
+
+### cat
+**Usage:** `cat`
+
+Would you like a picture of a cat? Of course you would, which is why this command exists. If you're lucky you might even get a gif.
+
+### catfact
+**Usage:** `catfact`
+
+Entertain your server with more facts about cats than you ever imagined!
 
 ### choose
 **Usage:** `choose option1|option2|...`
@@ -177,6 +197,11 @@ With the new Discord official API, bots cannot accept normal invites to servers.
 ### joke
 This one is dead simple. Use the command and it will tell you a joke!
 
+### kick
+**Usage:** `kick <username>`
+
+Much like the ban command, this command will kick the specified username.
+
 ### manga
 **Usage:** `manga <search query>`followed by the number of your desired selection
 
@@ -198,6 +223,11 @@ Dank memes are loved by many, but there's never enough for everyone. With Awesom
 **Usage:** `messages [<user or "me">]`
 
 This command is much like the `points` command, providing a simple way to check the number of messages you or another user have sent on the server in the past week. Use without a parameter to view the list for the entire server, use the `me` option to check for yourself, or provide a username as the parameter.
+
+### numfact
+**Usage:** `numfact <number>`
+
+Use this command to get an interesting (if a little useless) fact on the number you chose. Did you know that a haiku has 17 syllables in it? Well now you do!
 
 ### ping
 The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)
