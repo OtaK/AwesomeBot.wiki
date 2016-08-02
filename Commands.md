@@ -43,7 +43,6 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [linkme](#appstore-and-linkme) | Searches the Google Play Store for one or more apps
 | [list](#list)            | In-chat to-do list
 | [manga](#manga)          | Searches manga data
-| [me](#me)                | This commands emulates the `/me` command in other bots
 | [meme](#meme)            | Generates a dank new meme
 | [messages](#messages)    | Shows the number of messages a user has sent in the past week
 | [nuke](#nuke)            | Deletes messages in a channel, all or from a user
@@ -207,10 +206,6 @@ Much like the ban command, this command will kick the specified username.
 
 This command allows you to quickly look up information on a certain manga from [Manga Eden](http://www.mangaeden.com/eng/).
 
-### me
-**Usage:** `me <what you're doing>`
-
-This command is very similar to the `/me` command in other bots. It's best used as a way to post a status. For instance, `me is going to bed` would produce `@you is going to bed`.
 
 ### meme
 **Usage:** `meme image name|top text|bottom text`
@@ -227,7 +222,7 @@ This command is much like the `points` command, providing a simple way to check 
 ### numfact
 **Usage:** `numfact <number>`
 
-Use this command to get an interesting (if a little useless) fact on the number you chose. Did you know that a haiku has 17 syllables in it? Well now you do!
+Use this command to get an interesting (if a little useless) fact on the number you chose. Did you know that a haiku has 17 syllables in it? Well now you do! (numbers must be in arabic numeral form)
 
 ### ping
 The simplest command of them all! Ping gives you basic runtime stats for the bot: version, uptime, number of servers/users, and, if available, the status page URL. This command is also really useful for checking if the bot is alive. For more information on the status page, [click here.](Status)
@@ -244,11 +239,9 @@ We'll also take this opportunity to describe the AwesomePoints karma system. Thi
 Another way to get points is by winning the PointsBall lottery. Use `points lottery` to buy a ticket, which costs 500 points. You can buy as many tickets as you wish, only limited by the number of points you have. You can use `points lottery end` to choose the lottery winner immediately or wait an hour. There are some restrictions on this, though. There must be at least one other person who bought a lottery ticket and the winner cannot be a blocked user, so try not to spam when buying tickets. PointsBall winnings increase with time, starting at 20 and going up to 1 million before the count resets. There's no way to tell how much you win until the winner is chosen, which adds to the fun!
 
 ### profile
-**Usage:** `profile <username, "role", or "color"> [<role name or hex code>]`
+**Usage:** `profile <username>`
 
-This is the all-in-one command to view and set information about users. If no parameters are provided, it will show your user profile. This includes ID, avatar URL, points, strikes, the time you joined the server, when you last opened Discord, and any custom information you have set. If the parameter is a username or tag, a similar profile will be shown for the desired member.
-
-The `role` option allows you to set a custom role on the server if the bot has the necessary permissions. This will not elevate *your* permissions, but it servers as an equivalent to a flair. Use `profile role <role name>` to set, ensuring that the role you want is not already taken. Similarly, the `color` option allows you to set a custom color for yourself. Instead of a role name, provide a hex code preceded by `#`. For example: `profile color #FFFFFF` to set your color to white.
+This is the all-in-one command to view information about users. If no parameters are provided, it will show your user profile. This includes ID, avatar URL, points, strikes, the time you joined the server, when you last opened Discord, and any custom information you have set. If the parameter is a username, that user's profile will be displayed.
 
 ### quiet
 **Usage:** `quiet <"all" or no. of seconds>`
@@ -270,7 +263,7 @@ Sets a reminder to do something in a given amount of time. You'll get the remind
 ### roll
 **Usage:** `roll [<minimum number inclusive>] [<maximum number inclusive>]`
 
-The roll command generates a random number. Without any parameters, it will roll a 6-sided die. Otherwise, include a minimum integer and maximum integer as the range for the random number.
+The roll command generates a random number. Without any parameters, it will roll a 6-sided die. With one parameter, a number between 1 and `<number>` (inclusive) will be rolled. Otherwise, include a minimum integer and maximum integer as the range for the random number.
 
 ### rss
 **Usage:** `rss <feed name> [<count>]`
