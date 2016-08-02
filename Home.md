@@ -30,7 +30,7 @@ And finally, AwesomeBot can conduct **in-chat polls**, offers a fun **live trivi
 
 ### About This Repo
 
-This repository provides the source for the already-running `@AwesomeBot` instance. You are free to use this code as a base for your own bot, so long as you abide by the terms set in the license. Also, please join our [private Discord server](discord.awesomebot.xyz) if you are modifying the code in any way.
+This repository provides the source for the already-running `@AwesomeBot` instance. You are free to use this code as a base for your own bot, so long as you abide by the terms set in the license. Also, please join our [private Discord server](http://discord.awesomebot.xyz) if you are modifying the code in any way.
 
 If you want a stable bot, please use the [latest milestone release](https://github.com/BitQuote/AwesomeBot/releases/tag/v3.3.7p1).
 
