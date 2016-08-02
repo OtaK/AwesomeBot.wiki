@@ -32,7 +32,7 @@ Once you click run again, the output button in the lower-left will either turn g
 Javascript API
 -------------
 
-Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only a few methods and variables...
+Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only the following Objects, Variables, and Methods.
 
 ### Objects
 
