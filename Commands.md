@@ -49,6 +49,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [numfact](#numfact)      | Random fact about a number
 | [ping](#ping)            | A useful command to tell if the bot is alive
 | [points](#points)        | A quick way to get the number of points for a user
+| [poll](#poll)            | Quick way to run a poll on a server
 | [pokedex](#pokedex)      | Searches Pokemon database by Pokedex number
 | [profile](#profile)      | An all-in-one command to view or set information about users
 | [quiet](#quiet)          | Turns off the bot in the channel
