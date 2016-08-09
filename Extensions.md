@@ -41,7 +41,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - **name**: name of the user in the format specified in the server configuration,
  - **username**: user's global username
  - **nick**: user's nickname on the server (may be undefined)
- - **discriminator**: four-digit ID separating user from 10000 others that could have the same username
+ - **discriminator**: four-digit ID differentiating the user from the 9999 possible users with the same name
  - **id**: user's Discord ID
  - **isBot**: boolean for whether user is a bot
  - **mention**: string to mention the user in the format `<@ID>`
