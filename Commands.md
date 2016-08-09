@@ -18,7 +18,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [avatar](#avatar)        | Posts a user's profile picture
 | [ban](#ban)              | Removes a member from the server and prevents them from coming back
 | [calc](#calc)            | Quickly evaluate a mathematical expression
-| [cat](#cat)             | Random picture of a cat!
+| [cat](#cat)              | Random picture of a cat!
 | [catfact](#catfact)      | Random fact about cats
 | [chatterbot](#chatterbot) | Displays the chatterbot currently in use
 | [choose](#choose)        | Randomly chooses from a set of options
@@ -36,7 +36,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [image](#image)          | Searches Google Images with the given query and returns the first or a random result
 | [imdb](#imdb)            | Provides movie and TV show data
 | [imgur](#imgur)          | Uploads an image to Imgur
-| [info](#info)           | Lists basic stats about this server
+| [info](#info)            | Lists basic stats about this server
 | [join](#join)            | Returns the OAuth URL to add the bot to a server
 | [joke](#joke)            | Tells a random joke!
 | [kick](#kick)            | Removes a member from the server
@@ -55,6 +55,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [quiet](#quiet)          | Turns off the bot in the channel
 | [reddit](#reddit)        | Gets the top 1-5 HOT posts from a given sub on Reddit
 | [remindme](#remindme)    | Set a reminder for yourself in a given number of days, hours, minutes, or seconds
+| [role](#role)            | View or give yourself roles
 | [roll](#roll)            | Generate a random number. Without any parameters, this will roll a 6-sided die
 | [room](#room)            | Allows anyone to create a temporary channel with a few other members
 | [rss](#rss)              | Gets 1-5 entries from the provided RSS feed
@@ -63,7 +64,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [shorten](#shorten)      | Uses goo.gl to shorten or decode a URL
 | [stats](#stats)          | Shows the most active members, richest users, most played games, and most used commands on the server for this week
 | [stock](#stock)          | Fetches basic information about a stock symbol from Yahoo! Finance
-| [strikes](#strikes)     | Shows strikes for a user
+| [strikes](#strikes)      | Shows strikes for a user
 | [tag](#tag)              | A quick snippet response system, inspired by the command in 42
 | [time](#tag)             | Gets the time in a city or country
 | [translate](#translate)  | Uses Microsoft Translate to translate a word/phrase into another language
@@ -191,6 +192,21 @@ Fetches a GIF from Giphy with the given tags. There isn't anything else to it; j
 
 Much like the GIF command, the image command simply fetches the top Google Image Search result for a given query. Using the `random` option at the end will make it a random hit instead of top (for example: `image AwesomeBot random`).
 
+### imdb
+**Usage:** `imdb <search query>`
+
+Searches IMDb for your search query and returns the most relevant result. 
+
+### imgur
+**Usage:** `imgur` followed by a URL to an image
+
+Quick and simple command to upload an image to Imgur and give you a hotlink to it.
+
+### info
+**Usage:** `info`
+
+Displays basic information on your server, such as the number of members and the server owner.
+
 ### join
 With the new Discord official API, bots cannot accept normal invites to servers. Instead, you can use this command (it does not take any parameters) to get the OAuth URL for the bot, which will allow you to add it one of your servers. Note that you must have the Manage Server permission in a server to add a bot to it.
 
@@ -201,6 +217,11 @@ This one is dead simple. Use the command and it will tell you a joke!
 **Usage:** `kick <username>`
 
 Much like the ban command, this command will kick the specified username.
+
+### list
+**Usage:** `list <new entry>`
+
+A basic to-do list for your server. New entries are added with the above command, and simply typing `list` will display your entire to-do list.
 
 ### manga
 **Usage:** `manga <search query>`followed by the number of your desired selection
@@ -261,6 +282,11 @@ Sets a reminder to do something in a given amount of time. You'll get the remind
 
 ![remindme example](http://i.imgur.com/Y6KvkSD.png)
 
+### role
+**Usage:** `role` 
+
+By default `role` will display a list of the roles in your server as well as the users who have those roles. If you have role selection enabled on your server, you can you this command to add yourself to a role by typing `role <rolename>`.
+
 ### roll
 **Usage:** `roll [<minimum number inclusive>] [<maximum number inclusive>]`
 
@@ -299,6 +325,11 @@ The stats command is the frontend for the AwesomeBot's comprehensive stats syste
 Fetches information about a given stock symbol from Yahoo! Finance. That's pretty much it. Here's an example:
 
 ![stock command example](http://i.imgur.com/9gfLGsT.png)
+
+### strikes
+**Usage:** `strikes` or `strikes <username>`
+
+Use this command to view a list of users on your server who have strikes, or see detailed information on a user's strikes if the command is used with a username. 
 
 ### tag
 **Usage:** `tag <key>|[<value or ".">]`
