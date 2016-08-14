@@ -219,9 +219,9 @@ This one is dead simple. Use the command and it will tell you a joke!
 Much like the ban command, this command will kick the specified username.
 
 ### list
-**Usage:** `list <new entry>`
+**Usage:** `list <new entry>` or `list ["done", or "remove">] [<no. to finish or remove>]`
 
-A basic to-do list for your server. New entries are added with the above command, and simply typing `list` will display your entire to-do list.
+A basic to-do list for your server. New entries are added with the first command, and entries can be marked complete or deleted with `done` and `remove` respectively. Simply typing `list` will display your entire to-do list.
 
 ### manga
 **Usage:** `manga <search query>`followed by the number of your desired selection
@@ -283,9 +283,9 @@ Sets a reminder to do something in a given amount of time. You'll get the remind
 ![remindme example](http://i.imgur.com/Y6KvkSD.png)
 
 ### role
-**Usage:** `role` 
+**Usage:** `role` or  if custom roles are enabled on your server
 
-By default `role` will display a list of the roles in your server as well as the users who have those roles. If you have role selection enabled on your server, you can you this command to add yourself to a role by typing `role <rolename>`.
+By default `role` will display a list of the roles in your server as well as the users who have those roles. If you have role selection enabled on your server, you can you this command to add yourself to a role by typing `role <rolename>`. You can add other users to roles with `role <role name or hex code>[|<username or hex code>]`.
 
 ### roll
 **Usage:** `roll [<minimum number inclusive>] [<maximum number inclusive>]`
