@@ -123,12 +123,12 @@ Extensions have about 10 seconds to run and are responsible for sending messages
      - **name**: name of the rank
      - **max**: maximum activity score for members to have the rank
      - **role**: ID of role assigned to members with rank (may be undefined)
-     - **listing**: These can bet set in Public Data section of the config panel.
-       - **enabled**: a boolean value. Determines if the server shows up on the public server list.
-       - **description**: The description that people see if the server shows up on the public server list.
-       - **invite**: The Discord invite URL to your server.
- - **userSearch**_: function that takes a *str* and searches for server [Members](#user)
- - **createChannel**_: function that takes a *name* and creates a text channel on the server
+   - **listing**: These can be set in Public Data section of the config panel.
+     - **enabled**: a boolean value. Determines if the server shows up on the public server list
+     - **description**: The description that people see if the server shows up on the public server list
+     - **invite**: The Discord invite URL to your server
+- _**userSearch**_: function that takes a *str* and searches for server [Members](#user)
+- _**createChannel**_: function that takes a *name* and creates a text channel on the server
 
 #### Channel
 
