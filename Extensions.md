@@ -32,9 +32,35 @@ Once you click run again, the output button in the lower-left will either turn g
 Javascript API
 -------------
 
-Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only the following Objects, Variables, and Methods.
+Extensions have about 10 seconds to run and are responsible for sending messages (if necessary). They are sandboxed and have access to only the following built-in Javascript Objects/Functions, npm modules, and AwesomeBot Objects/Variables/Methods.
 
-### Objects
+#### Built-in JavaScript Objects
+
+ - **Array**
+ - **Date**
+ - **JSON**
+ - **Math**
+ - **Number**
+ - **Object**
+ - **RegExp**
+
+#### Built-in JavaScript Functions
+
+ - **decodeURI**
+ - **encodeURI**
+ - **isNaN**
+ - **parseInt**
+ - **setTimeout**
+
+#### npm Modules
+
+ - **feed-read**'s `feed` function. In AwesomeBot, this function is aliased to `rss`. See [rss](#rss) for details on its call and usage. See [here](https://www.npmjs.com/package/feed-read) for full npm documentation.
+ - **util**: A Java-esque port into JavaScript. See [here](https://www.npmjs.com/package/javascript.util) for full npm documentation
+ - **unirest**: A lightweight HTTP request library. See [here](http://unirest.io/nodejs.html) for full npm documentation.
+ - **xml-parser**: A XML parser library. In AwesomeBot, this function is aliased to `xmlparser`. See [xmlparser](#xmlparser). See [here](https://www.npmjs.com/package/xml-parser) for the full npm documentation.
+
+
+### AwesomeBot Objects
 
 #### User
 
@@ -97,8 +123,12 @@ Extensions have about 10 seconds to run and are responsible for sending messages
      - **name**: name of the rank
      - **max**: maximum activity score for members to have the rank
      - **role**: ID of role assigned to members with rank (may be undefined)
- - _**userSearch**_: function that takes a *str* and searches for server [Members](#user)
- - _**createChannel**_: function that takes a *name* and creates a text channel on the server
+     - **listing**: These can bet set in Public Data section of the config panel.
+       - **enabled**: a boolean value. Determines if the server shows up on the public server list.
+       - **description**: The description that people see if the server shows up on the public server list.
+       - **invite**: The Discord invite URL to your server.
+ - **userSearch**_: function that takes a *str* and searches for server [Members](#user)
+ - **createChannel**_: function that takes a *name* and creates a text channel on the server
 
 #### Channel
 
@@ -107,7 +137,9 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - **mention**: string to mention the channel in the format `<#ID>`
  - **position**: number indicating the position of the channel in the sidebar
  - **topic**: the channel topic (may be undefined)
+ - _**getMessages**_: function that takes a *num* and *callback(err,messages)*. Fetches the latest *num* messages from the channel and calls the *callback* function on them.
  - _**sendMessage**_: function that takes a *message* and sends it in the channel
+ - _**sendFile**_: function that takes a *url*, an optional *name*, and optional *message* and attaches the file provided by the url to the channel.
  - _**deleteMessages**_: function that takes a *usrid*, a *num* of messages to delete, and *callback* function
  - _**overwritePermissions**_: function that takes a *type* (`user` or `role`), an *id* (of the user or role), *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#overwritepermissions-channel-roleoruser-options-callback), and a *callback* (that takes an *error* which may be undefined)
  - _**muteUser**_: function that takes a *usrid* and a *callback* function (that takes an *error* which may be undefined)
@@ -120,6 +152,8 @@ Extensions have about 10 seconds to run and are responsible for sending messages
 
  - **name**: the name of the role
  - **id**: Discord ID of the role
+ - **mention**: string to mention the role in the format of `<@&ID>`
+ - **permissions**: a hash with Discord permission names (camelCase, no spaces) as the *key* and boolean as *value*
  - **position**: number indicating the position of the role on the list
  - **color**: hex color of the role, including the `#`
  - _**add**_: function that takes a *usrid* and adds a member to the role
@@ -127,7 +161,7 @@ Extensions have about 10 seconds to run and are responsible for sending messages
  - _**update**_: function that modifies the role and takes *options* as defined [here](https://discordjs.readthedocs.io/en/latest/docs_client.html#updaterole-role-data-callback)
  - _**delete**_: function that deletes the role and disassociates all members
 
-### Variables and Methods
+### AwesomeBot Variables and Methods
 
 #### `store`
 
@@ -141,13 +175,20 @@ Use this method to actually save changes to `store`. It accepts a *key* and a *v
 
 Deletes a *key* from `store`. Returns the updated `store`.
 
-#### `unirest`
+#### _`rss`_
 
-A lightweight HTTP request library, with full documentation available [here](http://unirest.io/nodejs.html).
+An alias to [npm](#npm-modules)'s `feed-read`'s feed function, which takes the following arguments:
+ - **url**: the URL of RSS feed
+ - **callback**: function that takes an *error* and array of *articles*. Each *article* is a hash:
+   - **title**: article's title
+   - **author**: author's name
+   - **link**: string of the url to the article
+   - **content**: HTML content of the article
+   - **published**: Date object of when the article was published
 
 #### _`xmlparser`_
 
-The function takes an XML body and parses it to JSON for easier handling in Javascript. Pretty simple.
+An alias to [npm](#npm-modules)'s xml-parser function. The function takes an XML body and parses it to JSON for easier handling in JavaScript.
 
 #### `imgur`
 
@@ -171,14 +212,6 @@ Google Image Search method using the Custom Search API that accepts these argume
  - **query**: string of search terms, in English
  - **num**: number of results to fetch, between 1 and 25
  - _**callback**_: function that takes a *url*
-
-#### _`rss`_
-
-The [feed-read](https://www.npmjs.com/package/feed-read) module's main method:
-
- - **site**: the URL of RSS feed
- - **count**: number of artices to fetch
- - _**callback**_: function that takes an *error* and array of *articles*
 
 #### `bot`
 
