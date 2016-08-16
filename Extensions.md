@@ -92,13 +92,13 @@ Extensions have about 10 seconds to run and are responsible for sending messages
      - **1**: reason for the strike
      - **2**: timestamp of when the strike was added
    - any values the user may have set in their server profile, stored as an object
- - _**setProfileKey**_: function that takes a *key* and optional *value* to set a field in the user's `profileData`
- - _**setSvrProfileKey**_: function that takes a *key* and optional *value* to set a field in the user's `statsData`
- - _**setNickname**_: function that takes a *nick* and requires AwesomeBot to have the "Manage Nicknames" permission
- - _**addStrike**_: function that takes a *reason* and adds a [strike](Configuration#strikes) to the user for admins to see
- - _**kick**_: function that kicks the user from the server if the bot has the "Kick Members" permission
- - _**block**_: function that adds the user to the [blocklist for this server](Configuration#blocked-members)
- - _**promote**_: function that adds the user to the [admins list for this server](Configuration#bot-admins)
+ - _**setProfileKey**_(`key`, _`value`_): function that takes a `key` and optional `value` to set a field in the user's `profileData`. If no `value` is provided, the `key` will be deleted.
+ - _**setSvrProfileKey**_(`key`,_`value`_): function that takes a `key` and optional `value` to set a field in the user's `statsData`. If no `value` is provided, the `key` will be deleted.
+ - _**setNickname**_(`nick`): function that takes a `nick` and requires AwesomeBot to have the "Manage Nicknames" permission
+ - _**addStrike**_(`reason`): function that takes a `reason` and adds a [strike](Configuration#strikes) to the user for admins to see
+ - _**kick**_(): function that kicks the user from the server if the bot has the "Kick Members" permission
+ - _**block**_(): function that adds the user to the [blocklist for this server](Configuration#blocked-members)
+ - _**promote**_(): function that adds the user to the [admins list for this server](Configuration#bot-admins)
 
 #### Server
 
