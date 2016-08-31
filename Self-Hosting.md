@@ -1,6 +1,9 @@
 This wiki page will guide you through setting up *your own instance* of AwesomeBot, from start to finish!
 
-But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but we've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands. **To prevent too many users from self-hosting and to keep track of self-hosted AwesomeBots, we require everyone to [apply for a self-host token](http://self-host.awesomebot.xyz/).** If you have sufficient experience and need to modify the bot beyond writing an extension, you'll most likely receive a key via email within 48-72 hours. If you modify the `postData` code in the bot in anyway, it will be considered a license violation. You will not receive any support on our [Discord server](http://discord.awesomebot.xyz/) and there will be potential for legal action against you. We know that won't apply to most of you, though!
+But you might be wondering whether it's a good idea to make your own AwesomeBot. There's a perfectly good [official AwesomeBot](https://discordapp.com/oauth2/authorize?&client_id=168130366450827264&scope=bot&permissions=0) available for use, but we've [open sourced](https://tldrlegal.com/license/creative-commons-attribution-noncommercial-(cc-nc)) the bot for people who want to modify him beyond [extensions](Extensions). Perhaps you want to change his name, icon, or implement powerful, application-specific commands.
+
+**Important**: We offer no support for anything self-host related in our official Discord server. We did not create the bot with the intention of letting other people self-host it. It is open-source so that you can if you want, but you are on your own. Even if the issue is code related, you are still on your own to resolve it.
+
 
 Getting Started
 ----------------
