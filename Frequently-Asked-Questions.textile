@@ -1,0 +1,33 @@
+h2. General
+
+* "What is AwesomeBot?":#awesomebot
+* "What is the current version of AwesomeBot?":#version
+* "How do I access the Admin Panel?":#admin-panel
+
+h2. Features
+
+* "Can AwesomeBot play music? If not, will this feature be added?":#music
+
+***
+
+h3=. General
+
+h4. <a name="awesomebot">Q:</a> What is AwesomeBot?
+
+*A:* AwesomeBot is a utility Discord bot written in NodeJS, utilizing the Discord.js API framework. It provides a vast collection of helpful and fun commands. If you write JavaScript, you can also create your custom commands in AwesomeBot's extension page in the Admin Panel. Please refer to the "Extension API":Extensions wiki page for details.
+
+h4. <a name="version">Q:</a> What is the current version of AwesomeBot?
+
+*A:* 3.4.3
+
+h4. <a name="admin-panel">Q:</a> How do I access the Admin Panel?
+
+*A:* Direct message AwesomeBot with @config <ServerName>@, replacing @<ServerName>@ with the name of your server. Do not include the wrapping @<@ and @>@.
+
+***
+
+h3=. Features
+
+h4. <a name="music">Q:</a> Can AwesomeBot play music? If not, will this feature be added?
+
+*A:* AwesomeBot cannot play music as of version 3.x and there are no plans to add this feature into 3.x. This feature is planned for the upcoming 4.0 version; however, no ETA is provided at this time.
