@@ -14,7 +14,7 @@ h3=. General
 
 h4. <a name="awesomebot">Q:</a> What is AwesomeBot?
 
-*A:* AwesomeBot is a utility Discord bot written in NodeJS, utilizing the Discord.js API framework. It provides a vast collection of helpful and fun commands. If you write JavaScript, you can also create your custom commands in AwesomeBot's extension page in the Admin Panel. Please refer to the "Extension API":Extensions wiki page for details.
+*A:* AwesomeBot is a utility Discord bot written in NodeJS, utilizing the Discord.js API framework. It provides a vast collection of helpful and fun commands. If you competent in JavaScript programming, you can create custom commands for your server in AwesomeBot's extension page in the Admin Panel. Please refer to the "Extension API":Extensions wiki page for details.
 
 h4. <a name="version">Q:</a> What is the current version of AwesomeBot?
 
