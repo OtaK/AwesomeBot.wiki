@@ -28,7 +28,7 @@ h4. <a name="version">Q:</a> What is the current version of AwesomeBot?
 
 h4. <a name="unresponsive">Q:</a> Why is AwesomeBot not responding to commands?
 
-*A:* The common answer is that AwesomeBot is down. You can check the "AwesomeBot Status":"http://status.awesomebot.xyz" page for uptime status. If the bot is down, here are some "reasons why it may be down":#downtime.
+*A:* The common answer is that AwesomeBot is down. You can check the "AwesomeBot Status":http://status.awesomebot.xyz page for uptime status. If the bot is down, here are some "reasons why it may be down":#downtime.
 
 h4. <a name="downtime">Q:</a> Why is AwesomeBot down? When will it be back?
 
@@ -37,7 +37,7 @@ h4. <a name="downtime">Q:</a> Why is AwesomeBot down? When will it be back?
 * Discord API is broken.
 * A discord.js 8.x bug. This will be fixed in AwesomeBot v4.
 
-Most downtime cases, AwesomeBot just needs to be restarted; however, not all of us have server access to do this. So unfortunately, an ETA on when AwesomeBot will be back up is not possible in most downtime cases. We have monitors set up to alert us when it is down, so please do not spam our official Discord chat with downtime alerts. We will get AwesomeBot back up as soon as possible. We apologize for the inconvenience and appreciate your patience. You can always refer to the "AwesomeBot Status":"http://status.awesomebot.xyz" page for uptime status.
+Most downtime cases, AwesomeBot just needs to be restarted; however, not all of us have server access to do this. So unfortunately, an ETA on when AwesomeBot will be back up is not possible in most downtime cases. We have monitors set up to alert us when it is down, so please do not spam our official Discord chat with downtime alerts. We will get AwesomeBot back up as soon as possible. We apologize for the inconvenience and appreciate your patience. You can always refer to the "AwesomeBot Status":http://status.awesomebot.xyz page for uptime status.
 
 P.S.: We are always working on making AwesomeBot as stable as possible. Sometimes, that requires major code changes and refactoring. Other times, it requires infrastructure changes. These things won't happen overnight. If you are interested in helping or have ideas for improving AwesomeBot, please post them up in our Discord server.
 
