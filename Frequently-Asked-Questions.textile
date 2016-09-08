@@ -4,7 +4,7 @@ h2. General
 * "What is the current version of AwesomeBot?":#version
 * "Why is AwesomeBot not responding to commands?":#unresponsive
 * "Why is AwesomeBot down? When will it be back?":#downtime
-* "Do you accept donations?":#donations
+* "Do you accept donations? Why or why not?":#donations
 
 h2. Admin Panel
 * "How do I access the Admin Panel?":#admin-panel-access
@@ -41,9 +41,9 @@ Most downtime cases, AwesomeBot just needs to be restarted; however, not all of 
 
 P.S.: We are always working on making AwesomeBot as stable as possible. Sometimes, that requires major code changes and refactoring. Other times, it requires infrastructure changes. These things won't happen overnight. If you are interested in helping or have ideas for improving AwesomeBot, please post them up in our Discord server.
 
-h4. <a name="donations">Q:</a> Do you accept donations?
+h4. <a name="donations">Q:</a> Do you accept donations? Why or why not?
 
-*A:* No.
+*A:* No. People who donate may expect certain things that we cannot or will not meet. While we are committed and dedicated to making this project the best it can be, it is a hobby and not a job. Donations will not solve problems existing in AwesomeBot any faster, nor will it speed up development. We always appreciate the sentiment. For now, we rather have people contribute by writing wiki pages or writing code and creating pull requests rather than donations.
 
 ***
 
