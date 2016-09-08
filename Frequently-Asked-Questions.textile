@@ -45,6 +45,15 @@ h4. <a name="donations">Q:</a> Do you accept donations? Why or why not?
 
 *A:* No. People who donate may expect certain things that we cannot or will not meet. While we are committed and dedicated to making this project the best it can be, it is a hobby and not a job. Donations will not solve problems existing in AwesomeBot any faster, nor will it speed up development. We always appreciate the sentiment. For now, we rather have people contribute by writing wiki pages or writing code and creating pull requests rather than donations.
 
+The AwesomeBot Team would prefer for you to donate to one of their chosen charities
+"Charity:Water":https://donate.charitywater.org/donate/home - Helps provide clean drinking water around the world
+"Doctors Without Borders":https://donate.doctorswithoutborders.org/onetime.cfm - Help provide crucial aid in times of need
+"Make-a-Wish Foundation":https://secure2.wish.org/site/SPageServer?pagename=donate_now&chid=100-000 - Gives children with life-threatening illnesses a once in a lifetime experience
+"Rays of Sunshine":https://raysofsunshine.org.uk/donate/ - Like WISH foundation but based in the UK
+"Theodora Trust":https://uk.theodora.org/en-gb/action/fundraise-us - Helps to bring joy to children in hospitals and hospices - tinytaco's favourite charity.
+
+*If you support any of these, thank you.*
+
 ***
 
 h3=. Admin Panel
