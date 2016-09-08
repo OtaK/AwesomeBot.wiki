@@ -1,4 +1,4 @@
-h1. AwesomeBot v3.x Frequently Asked Questions
+h1. AwesomeBot v3.x FAQs
 
 h2. General
 
