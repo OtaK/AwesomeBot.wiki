@@ -4,7 +4,7 @@ h2. General
 * "What is the current version of AwesomeBot?":#version
 
 h2. Admin Panel
-* "How do I access the Admin Panel?":#admin-panel
+* "How do I access the Admin Panel?":#admin-panel-access
 * "Why do I get @Error saving changes@ in the Admin Panel?":#admin-panel-logout
 
 h2. Features
@@ -27,7 +27,7 @@ h4. <a name="version">Q:</a> What is the current version of AwesomeBot?
 
 h3=. Admin Panel
 
-h4. <a name="admin-panel">Q:</a> How do I access the Admin Panel?
+h4. <a name="admin-panel-access">Q:</a> How do I access the Admin Panel?
 
 *A:* Direct message AwesomeBot with @config <ServerName>@, replacing @<ServerName>@ with the name of your server. Do not include the wrapping @<@ and @>@.
 
