@@ -3,7 +3,7 @@ h2. General
 * "What is AwesomeBot?":#awesomebot
 * "What is the current version of AwesomeBot?":#version
 * "Why is AwesomeBot not responding to commands?":#unresponsive
-* "Why is AwesomeBot down? When will it be back?":#downtime
+* "Why is AwesomeBot down? When will it be back up?":#downtime
 * "Do you accept donations? Why or why not?":#donations
 
 h2. Admin Panel
@@ -30,7 +30,7 @@ h4. <a name="unresponsive">Q:</a> Why is AwesomeBot not responding to commands?
 
 *A:* The common answer is that AwesomeBot is down. You can check the "AwesomeBot Status":http://status.awesomebot.xyz page for uptime status. If the bot is down, here are some "reasons why it may be down":#downtime.
 
-h4. <a name="downtime">Q:</a> Why is AwesomeBot down? When will it be back?
+h4. <a name="downtime">Q:</a> Why is AwesomeBot down? When will it be back up?
 
 *A:* There are a lot of factors that may cause AwesomeBot to be down. The most common ones are:
 * Routine bot or server maintenance.
