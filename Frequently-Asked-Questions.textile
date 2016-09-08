@@ -1,5 +1,3 @@
-h1. AwesomeBot v3.x FAQs
-
 h2. General
 
 * "What is AwesomeBot?":#awesomebot
