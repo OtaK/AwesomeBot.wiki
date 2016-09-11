@@ -28,8 +28,6 @@ The bot name can be anything you wish, other than "AwesomeBot" or anything simil
 
 Open `auth.json` in the bot directory and fill in the values for `token` and `client_id` with the credentials for your Discord bot application. Make sure to include the existing quotation marks. You can include the URL for the bot's avatar if you want, but this can be changed at any time via the [maintainer console](Configuration#maintainer-console).
 
-Also, make sure to enter the AwesomeBot self-host token you received via email in the `awesome_token` field. Without it, your bot won't start up!
-
 Now that we have the bot account ready, we can get all our API keys...
 
 *Just one thing: we know `carbon_key` is listed in `auth.json`. Don't worry about this and don't use it.*
