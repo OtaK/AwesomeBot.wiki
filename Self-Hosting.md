@@ -8,7 +8,7 @@ But you might be wondering whether it's a good idea to make your own AwesomeBot.
 Getting Started
 ----------------
 
-1. Make sure you have [Git](https://git-scm.com/) and [NodeJS](https://nodejs.org/en/) installed on your computer.
+1. Make sure you have [Git](https://git-scm.com/) and [NodeJS v5.11 or 5.12](https://nodejs.org/en/) installed on your computer.
 2. For all the latest features, use `git clone https://github.com/BitQuote/AwesomeBot.git`. If you want a very stable bot, grab the [latest milestone release](https://github.com/BitQuote/AwesomeBot/releases/tag/v3.4).
 3. Extract the archive if necessary
 4. Run `npm install` in the bot's directory to fetch the required Node modules
@@ -27,6 +27,8 @@ The bot name can be anything you wish, other than "AwesomeBot" or anything simil
 ![bot info page](http://i.imgur.com/d3IBy9p.png)
 
 Open `auth.json` in the bot directory and fill in the values for `token` and `client_id` with the credentials for your Discord bot application. Make sure to include the existing quotation marks. You can include the URL for the bot's avatar if you want, but this can be changed at any time via the [maintainer console](Configuration#maintainer-console).
+
+**Important to note:** [Recent API changes](https://github.com/hammerandchisel/discord-api-docs/issues/119) require you to prefix your 'token' with "Bot " (make sure to keep that blank space between "Bot" and your actual token).
 
 Now that we have the bot account ready, we can get all our API keys...
 
