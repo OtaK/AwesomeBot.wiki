@@ -9,6 +9,7 @@ h2. General
 h2. Admin Panel
 * "How do I access the Admin Panel?":#admin-panel-access
 * "Why do I get @Error saving changes@ or @Authentication failed@ in the Admin Panel?":#admin-panel-logout
+* "How to set up automatic RSS feed updates?":#rss-updates
 
 h2. Features
 
@@ -65,6 +66,10 @@ h4. <a name="admin-panel-access">Q:</a> How do I access the Admin Panel?
 h4. <a name="admin-panel">Q:</a> Why do I get @Error saving changes@ or @Authentication failed@ in the Admin Panel?
 
 *A:* The most likely cause is that you got timed out. The Admin Panel is session-based and times out after a certain period of time for security reasons. To solve this, refresh the page or click the Log Out button at the top right. Then ask AwesomeBot for a new URL.
+
+h4. <a name="rss-updates">Q:</a> How to set up automatic RSS feed updates?
+
+*A:* Log into the "Admin Panel":#admin-panel-access and click on @RSS Feeds@ in the left navigation. Add your RSS Feed using the @Feed name@ and @RSS URL@ fields, and clicking the @Add@ button. After it is added, it will show up in the table. Click on the green @Updates@ button for the feed and select the channel(s) that you want RSS updates to be posted in. That is it. AwesomeBot runs RSS updates for all servers on a 10-minute timer. Due to the sheer number of servers, RSS updates may be delayed by a few minutes; however, it is not expected to be delayed by more than 5 minutes.
 
 ***
 
