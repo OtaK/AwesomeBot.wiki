@@ -45,7 +45,7 @@ Each of the following are available for use in a public chat. Tag the bot and us
 | [manga](#manga)          | Searches manga data
 | [meme](#meme)            | Generates a dank new meme
 | [messages](#messages)    | Shows the number of messages a user has sent in the past week
-| [nuke](#nuke)            | Deletes messages in a channel, all or from a user
+| [nuke](#nuke)            | Deletes number of messages in a channel, optionally only from specific user.
 | [numfact](#numfact)      | Random fact about a number
 | [ping](#ping)            | A useful command to tell if the bot is alive
 | [points](#points)        | A quick way to get the number of points for a user
