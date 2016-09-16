@@ -63,7 +63,7 @@ h4. <a name="admin-panel-access">Q:</a> How do I access the Admin Panel?
 
 *A:* Direct message AwesomeBot with @config <ServerName>@, replacing @<ServerName>@ with the name of your server. Do not include the wrapping @<@ and @>@.
 
-h4. <a name="admin-panel">Q:</a> Why do I get @Error saving changes@ or @Authentication failed@ in the Admin Panel?
+h4. <a name="admin-panel-logout">Q:</a> Why do I get @Error saving changes@ or @Authentication failed@ in the Admin Panel?
 
 *A:* The most likely cause is that you got timed out. The Admin Panel is session-based and times out after a certain period of time for security reasons. To solve this, refresh the page or click the Log Out button at the top right. Then ask AwesomeBot for a new URL.
 
