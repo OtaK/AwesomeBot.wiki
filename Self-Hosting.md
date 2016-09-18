@@ -101,6 +101,7 @@ Hosting
 An important component of AwesomeBot is the web interface, where you can view the bot's status and configure him in general or in servers. If you're running the bot locally, the web interface is accessible at [localhost:8080](http://localhost:8080). However, running the bot locally is often impractical and unreliable (since your computer might not always be on).
 
 We recommend hosting your bot on a cloud application hosting service. There are many available, ranging in price, including [Amazon AWS](https://aws.amazon.com/), [Google Cloud Platform](https://cloud.google.com/), [Heroku](https://www.heroku.com/), [Microsoft Azure](https://azure.microsoft.com/en-us/), and more. While these offer a robust feature set and high performance, they're often expensive and unnecessary simply for hosting a Discord bot. Instead, we suggest RedHat's [OpenShift](https://www.openshift.com/) service, which allows up to 3 applications for free with good uptime and reliable performance.
+**Please note:** OpenShift has now changed to a 30 day trial, we recommend looking for a provider on https://lowendbox.com/ to suit the small amount of resources the bot needs.
 
 [This article](https://blog.openshift.com/run-your-nodejs-projects-on-openshift-in-two-simple-steps/) provides an easy-to-follow guide to hosting a NodeJS app (AwesomeBot is built with NodeJS) on OpenShift. Also, make sure to use [this OpenShift cartridge](https://raw.githubusercontent.com/icflorescu/openshift-cartridge-nodejs/master/metadata/manifest.yml) for an up-to-date NodeJS. 
 
