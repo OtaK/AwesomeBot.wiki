@@ -77,7 +77,8 @@ The First Run
 -------------
 
 Now that `auth.json` is complete, there's just one more thing you need to setup. Find your personal Discord user ID by joining [our private server](https://discord.gg/0pRFCTcG2aJl6QVw) and using `!profile`. Paste this into the `maintainer` section in `data/config.json`.
-**Important: ** Don't forget to add the URL that points to the web panel of your bot (IP/Domain:Port) into the `hosting` sectiong inside `data/config.json`. 
+
+**Important:** Don't forget to add the URL that points to the web panel of your bot (IP/Domain:Port) into the `hosting` sectiong inside `data/config.json`. 
 
 Finally, you can start the bot by running `node bot.js` in the bot directory!
 
